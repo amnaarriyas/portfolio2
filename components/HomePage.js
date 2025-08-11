@@ -187,6 +187,7 @@ export default function HomePage() {
           flex flex-col justify-center items-center text-center
           text-sm leading-tight
           overflow-hidden whitespace-normal
+          z-50
         "
       >
         Let’s <br /> Connect!
