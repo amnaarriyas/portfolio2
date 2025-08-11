@@ -75,10 +75,10 @@ export default function HomePage() {
 
         {/* Tagline */}
 <div className="font-serifItalic text-3xl sm:text-4xl md:text-5xl leading-tight sm:leading-snug md:leading-snug  md:pt-0 px-4 md:px-0 max-w-xl mx-auto text-left">
-  Designing Experiences
+  Designing experiences
   <br />
   <span className="font-serifItalic ">
-    That Feel As Good As They Look
+    that feel as good as they look.
   </span>
 </div>
 
