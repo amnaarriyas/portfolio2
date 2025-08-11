@@ -1,0 +1,190 @@
+import React from "react";
+import TagCard from "./TagCard";
+
+// Fisher–Yates shuffle helper
+function shuffleArray(arr) {
+  const array = [...arr];
+  for (let i = array.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [array[i], array[j]] = [array[j], array[i]];
+  }
+  return array;
+}
+
+export default function HomePage() {
+  const leftTags = [
+    "Life is good",
+    "All is well",
+    "Colors are a bit overrated",
+    "Being a little crazy is a blessing",
+    "Minimalism matters",
+    "Keep it simple",
+    "Kindness is always a solution",
+    "Embrace the chaos",
+    "Stay curious",
+    "Never stop learning",
+    "Keep pushing boundaries",
+    "Stay humble",
+  ];
+
+  const rightTags = [
+    "Creativity first",
+    "Trust the process",
+    "Simplicity wins",
+    "Enjoy little things",
+    "Design with love",
+    "Stay curious",
+    "Never stop learning",
+    "Keep pushing boundaries",
+    "Stay humble",
+    "Embrace the chaos",
+    "Keep it simple",
+    "Kindness is always a solution",
+  ];
+
+  const leftRow = [...leftTags, ...shuffleArray(leftTags)];
+  const rightRow = [...rightTags, ...shuffleArray(rightTags)];
+
+  return (
+    <div
+      className="
+        min-h-screen w-full font-sans text-[#f8eedc] relative
+        bg-gradient-to-b from-[#000000] via-[#0f0f0f] to-[#292929]
+        bg-no-repeat bg-fixed
+      "
+    >
+      {/* Hero Section */}
+      <div className="relative grid grid-cols-1 md:grid-cols-2 items-center px-6 md:px-16">
+        {/* Navbar */}
+        <nav className="absolute top-0 left-0 w-full flex justify-start md:justify-end items-center px-6 md:px-8 py-6 text-l z-10">
+          <a
+            href="#about"
+            className="font-clash font-normal ml-0 md:ml-6 hover:opacity-80"
+          >
+            About
+          </a>
+          <a href="#resume" className="font-clash font-normal ml-6 hover:opacity-80">
+            Resume
+          </a>
+        </nav>
+
+        {/* Tag Card */}
+        <div className="flex justify-center mt-10 md:mt-0">
+          <TagCard />
+        </div>
+
+        {/* Tagline */}
+<div className="font-serifItalic text-3xl sm:text-4xl md:text-5xl leading-tight sm:leading-snug md:leading-snug  md:pt-0 px-4 md:px-0 max-w-xl mx-auto text-left">
+  Designing Experiences
+  <br />
+  <span className="font-serifItalic ">
+    That Feel As Good As They Look
+  </span>
+</div>
+
+      </div>
+
+      {/* Recents Section */}
+      <div className="relative w-full max-w-4xl mx-auto mt-20 mb-20 px-4 sm:px-6 lg:px-8">
+        {/* Tab */}
+        <div className="absolute -top-5 right-4 sm:right-6 z-10 flex items-center justify-center w-[110px] sm:w-[135px] h-[30px] sm:h-[36px]">
+          <img
+            src="/images/Vector 9.svg"
+            alt="Recents tab background"
+            className="absolute inset-0 w-full h-full object-contain"
+          />
+          <span className="font-clash font-normal relative text-[#060606] font-serif text-base sm:text-lg">
+            Recents
+          </span>
+        </div>
+
+        {/* Border list */}
+        <div className="border border-[#F5E8DD] rounded-md overflow-hidden">
+          {[...Array(8)].map((_, i) => (
+            <div
+              key={i}
+              className="border-t first:border-t-0 border-[#F5E8DD] min-h-[50px] sm:min-h-[59px] flex items-center px-3 font-clash font-normal sm:px-4"
+            >
+              <span className="text-[#F5E8DD] opacity-70 text-sm sm:text-base truncate">
+                Item {i + 1}
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Category Cards */}
+      <div className="flex flex-wrap justify-center gap-5 sm:gap-12 mt-40 px-3 mb-40 sm:px-4">
+        {["Case Studies", "Posters", "Experiments"].map((label) => (
+          <div
+            key={label}
+            className="
+              w-[85%] sm:w-[180px] md:w-[200px] lg:w-[220px]
+              h-[120px] sm:h-[140px] lg:h-[160px]
+              bg-[#292929] rounded-2xl sm:rounded-2xl
+              flex justify-center items-center
+              shadow-[0px_20px_10px_rgba(0,0,0,0.02),0px_12px_8px_rgba(0,0,0,0.05),0px_6px_6px_rgba(0,0,0,0.08)]
+              transition-transform duration-300 hover:scale-105
+            "
+          >
+            <span
+              className="
+                font-clash font-normal
+                text-[18px] sm:text-[20px] lg:text-[24px]
+                leading-snug text-[#F5E8DD] text-center px-3
+              "
+            >
+              {label}
+            </span>
+          </div>
+        ))}
+      </div>
+
+      {/* Thoughts / Tags Section */}
+      <div className="mt-20 mb-28 text-center px-4 relative overflow-hidden font-clash font-normal">
+        <div className="space-y-4">
+          {/* Row 1 (scroll left) */}
+          <div className="flex whitespace-nowrap animate-scroll-left">
+            {leftRow.map((tag, idx) => (
+              <span
+                key={`left-${idx}`}
+                className="mx-2 px-4 py-2 bg-[#1c1c1c] rounded-lg text-sm text-[#f8eedc] shadow"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          {/* Row 2 (scroll right) */}
+          <div className="flex whitespace-nowrap animate-scroll-right">
+            {rightRow.map((tag, idx) => (
+              <span
+                key={`right-${idx}`}
+                className="mx-2 px-4 py-2 bg-[#1c1c1c] rounded-lg text-sm text-[#f8eedc] shadow"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Floating Connect Button */}
+      <div className="pb-8" />
+      <button
+        className="
+          font-clash font-normal fixed bottom-6 right-6
+          bg-[#1c1c1c] text-[#f8eedc]
+          w-20 h-20
+          rounded-full shadow-lg
+          hover:scale-105 transition
+          flex flex-col justify-center items-center text-center
+          text-sm leading-tight
+          overflow-hidden whitespace-normal
+        "
+      >
+        Let’s <br /> Connect!
+      </button>
+    </div>
+  );
+}
