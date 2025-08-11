@@ -99,7 +99,7 @@ export default function HomePage() {
             alt="Recents tab background"
             className="absolute inset-0 w-full h-full object-contain"
           />
-          <span className="font-clash font-normal relative text-[#060606] font-serif text-base sm:text-lg">
+          <span className="font-clash relative text-[#060606]  text-base sm:text-lg">
             Recents
           </span>
         </div>
