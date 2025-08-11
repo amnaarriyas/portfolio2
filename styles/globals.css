@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+html, body {
+  background-color: #000; /* fallback background */
+  overflow-x: hidden; /* prevent horizontal scroll glitches */
+}
+
 body {
   @apply text-brandText font-clash;
 }
@@ -9,4 +14,3 @@ body {
 .emphasis {
   @apply font-serifItalic italic;
 }
-

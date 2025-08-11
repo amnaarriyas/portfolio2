@@ -49,8 +49,11 @@ export default function HomePage() {
     <div
       className="
         min-h-screen w-full font-sans text-[#f8eedc] relative
+        bg-black
         bg-gradient-to-b from-[#000000] via-[#0f0f0f] to-[#292929]
         bg-no-repeat bg-fixed
+        overflow-x-hidden
+        pb-32
       "
     >
       {/* Hero Section */}
@@ -74,13 +77,17 @@ export default function HomePage() {
         </div>
 
         {/* Tagline */}
-<div className="font-serifItalic text-3xl sm:text-4xl md:text-5xl leading-tight sm:leading-snug md:leading-snug  md:pt-0 px-4 md:px-0 max-w-xl mx-auto text-left">
-  Designing experiences
-  <br />
-  <span className="font-serifItalic ">
-    that feel as good as they look.
-  </span>
+<div className="flex justify-start px-4 md:px-0 max-w-xl mx-auto text-left pt-8 sm:pt-4 md:pt-0">
+  <p className="font-serifItalic text-3xl sm:text-4xl md:text-5xl leading-tight sm:leading-snug md:leading-snug">
+    Designing experiences
+    <br />
+    <span className="block">
+      that feel as good as they look.
+    </span>
+  </p>
 </div>
+
+
 
       </div>
 
@@ -170,7 +177,6 @@ export default function HomePage() {
       </div>
 
       {/* Floating Connect Button */}
-      <div className="pb-8" />
       <button
         className="
           font-clash font-normal fixed bottom-6 right-6
