@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 html, body {
-  background-color: #000; /* fallback background */
+  background-color: #292525; /* fallback background */
   overflow-x: hidden; /* prevent horizontal scroll glitches */
 }
 
