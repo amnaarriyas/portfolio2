@@ -78,9 +78,8 @@ export default function HomePage() {
 
         {/* Tagline */}
 <div className="flex justify-start px-4 md:px-0 max-w-xl mx-auto text-left pt-8 sm:pt-4 md:pt-0">
-  <p className="font-serifItalic text-3xl sm:text-4xl md:text-5xl leading-tight sm:leading-snug md:leading-snug">
+  <p className="font-clash text-2xl sm:text-3xl md:text-4xl leading-tight sm:leading-snug md:leading-snug">
     Designing experiences
-    <br />
     <span className="block">
       that feel as good as they look.
     </span>
