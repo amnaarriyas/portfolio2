@@ -105,18 +105,19 @@ export default function HomePage() {
         </div>
 
         {/* Border list */}
-        <div className="border border-[#F5E8DD] rounded-md overflow-hidden">
-          {[...Array(8)].map((_, i) => (
-            <div
-              key={i}
-              className="border-t first:border-t-0 border-[#F5E8DD] min-h-[50px] sm:min-h-[59px] flex items-center px-3 font-clash font-normal sm:px-4"
-            >
-              <span className="text-[#F5E8DD] opacity-70 text-sm sm:text-base truncate">
-                Item {i + 1}
-              </span>
-            </div>
-          ))}
-        </div>
+        <div className="border border-[rgba(245,232,221,0.5)] opacity-100 rounded-md overflow-hidden">
+  {[...Array(8)].map((_, i) => (
+    <div
+      key={i}
+className="border-t first:border-t-0 border-[rgba(245,232,221,0.5)] bg-white/5 min-h-[50px] sm:min-h-[59px] flex items-center px-3 font-clash font-normal sm:px-4"
+    >
+      <span className="text-[#F5E8DD] opacity-100 text-sm sm:text-base truncate">
+        Item {i + 1}
+      </span>
+    </div>
+  ))}
+</div>
+
       </div>
 
       {/* Category Cards */}
