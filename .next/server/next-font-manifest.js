@@ -1,1 +1,0 @@
-self.__NEXT_FONT_MANIFEST="{\"pages\":{\"/_app\":[\"static/media/d60c2bc883099b54-s.p.otf\",\"static/media/e95bbbbadb877b3c-s.p.otf\",\"static/media/e4a215cf4d491fac.p.woff2\"]},\"app\":{},\"appUsingSizeAdjust\":false,\"pagesUsingSizeAdjust\":true}"

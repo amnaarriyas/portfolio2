@@ -1,5 +1,7 @@
 import React from "react";
 import TagCard from "./TagCard";
+import Link from "next/link";
+import { recents } from "../data/projects";
 
 // Fisher–Yates shuffle helper
 function shuffleArray(arr) {
@@ -66,7 +68,10 @@ export default function HomePage() {
           >
             About
           </a>
-          <a href="#resume" className="font-clash font-normal ml-6 hover:opacity-80">
+          <a
+            href="#resume"
+            className="font-clash font-normal ml-6 hover:opacity-80"
+          >
             Resume
           </a>
         </nav>
@@ -77,17 +82,14 @@ export default function HomePage() {
         </div>
 
         {/* Tagline */}
-<div className="flex justify-start px-4 md:px-0 max-w-xl mx-auto text-left pt-8 sm:pt-4 md:pt-0">
-  <p className="font-clash text-2xl sm:text-3xl md:text-4xl leading-tight sm:leading-snug md:leading-snug">
-    Designing experiences
-    <span className="block">
-      that feel as good as they look.
-    </span>
-  </p>
-</div>
-
-
-
+        <div className="flex justify-start px-4 md:px-0 max-w-xl mx-auto text-left pt-16 sm:pt-12 md:pt-0">
+          <p className="font-clash text-2xl sm:text-3xl md:text-4xl leading-tight sm:leading-snug md:leading-snug">
+            Designing experiences
+            <span className="block">
+              that feel as good as they look.
+            </span>
+          </p>
+        </div>
       </div>
 
       {/* Recents Section */}
@@ -99,51 +101,57 @@ export default function HomePage() {
             alt="Recents tab background"
             className="absolute inset-0 w-full h-full object-contain"
           />
-          <span className="font-clash relative text-[#060606]  text-base sm:text-lg">
+          <span className="font-clash relative text-[#060606] text-base sm:text-lg">
             Recents
           </span>
         </div>
 
-        {/* Border list */}
-        <div className="border border-[rgba(245,232,221,0.5)] opacity-100 rounded-md overflow-hidden">
-  {[...Array(8)].map((_, i) => (
-    <div
-      key={i}
-className="border-t first:border-t-0 border-[rgba(245,232,221,0.5)] bg-white/5 min-h-[50px] sm:min-h-[59px] flex items-center px-3 font-clash font-normal sm:px-4"
+
+{/* Border list (data-driven) */}
+<div className="border border-[#F5E8DD]/30 rounded-md overflow-hidden">
+  {recents.map((item) => (
+    <Link
+      key={item.title}
+      href={item.link}
+      className="
+        flex items-center
+        border-t first:border-t-0 border-[#F5E8DD]/20 
+        bg-white/5 hover:bg-white/10 transition-colors
+        min-h-[50px] sm:min-h-[59px] 
+        px-3 sm:px-4
+      "
     >
-      <span className="text-[#F5E8DD] opacity-100 text-sm sm:text-base truncate">
-        Item {i + 1}
+      <span className="font-clash text-[#F5E8DD]/95 text-sm sm:text-base truncate text-left">
+        {item.title}
       </span>
-    </div>
+    </Link>
   ))}
 </div>
 
-      </div>
+  </div>
 
       {/* Category Cards */}
       <div className="flex flex-wrap justify-center gap-5 sm:gap-12 mt-40 px-3 mb-40 sm:px-4">
         {["Case Studies", "Posters", "Experiments"].map((label) => (
-          <div
+          <Link
             key={label}
+            href={`/${label.toLowerCase().replace(" ", "-")}`}
             className="
               w-[85%] sm:w-[180px] md:w-[200px] lg:w-[220px]
               h-[120px] sm:h-[140px] lg:h-[160px]
-              bg-[#292929] rounded-2xl sm:rounded-2xl
+              bg-[#292929] rounded-2xl
               flex justify-center items-center
               shadow-[0px_20px_10px_rgba(0,0,0,0.02),0px_12px_8px_rgba(0,0,0,0.05),0px_6px_6px_rgba(0,0,0,0.08)]
               transition-transform duration-300 hover:scale-105
             "
           >
             <span
-              className="
-                font-clash font-normal
-                text-[18px] sm:text-[20px] lg:text-[24px]
-                leading-snug text-[#F5E8DD] text-center px-3
-              "
+              className="font-clash font-normal text-[18px] sm:text-[20px] lg:text-[24px]
+              leading-snug text-[#F5E8DD] text-center px-3"
             >
               {label}
             </span>
-          </div>
+          </Link>
         ))}
       </div>
 
@@ -177,7 +185,8 @@ className="border-t first:border-t-0 border-[rgba(245,232,221,0.5)] bg-white/5 m
       </div>
 
       {/* Floating Connect Button */}
-      <button
+      <a
+        href="mailto:your@email.com"
         className="
           font-clash font-normal fixed bottom-6 right-6
           bg-[#1c1c1c] text-[#f8eedc]
@@ -191,7 +200,7 @@ className="border-t first:border-t-0 border-[rgba(245,232,221,0.5)] bg-white/5 m
         "
       >
         Let’s <br /> Connect!
-      </button>
+      </a>
     </div>
   );
 }
