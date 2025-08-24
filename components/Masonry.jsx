@@ -65,13 +65,12 @@ const Masonry = ({
   colorShiftOnHover = false,
   gutter = 16,
 }) => {
-// Responsive columns: 2 on mobile, 3–6 on larger screens
-const columns = useMedia(
-  ["(min-width:1800px)", "(min-width:1500px)", "(min-width:1200px)", "(min-width:900px)"],
-  [6, 5, 4, 3], // columns for desktops and tablets
-  2 // default on mobile
-);
-
+  // Responsive columns: 2 on mobile, 3–6 on desktops
+  const columns = useMedia(
+    ["(min-width:1800px)", "(min-width:1500px)", "(min-width:1200px)", "(min-width:900px)"],
+    [6, 5, 4, 3],
+    2
+  );
 
   const [containerRef, { width }] = useMeasure();
   const [imagesReady, setImagesReady] = useState(false);
@@ -103,7 +102,7 @@ const columns = useMedia(
   const getInitialPosition = (item) => {
     const rect = containerRef.current?.getBoundingClientRect();
     if (!rect) return { x: item.x, y: item.y };
-    const direction = animateFrom === "random" ? ["top", "bottom", "left", "right"][Math.floor(Math.random() * 4)] : animateFrom;
+    let direction = animateFrom === "random" ? ["top", "bottom", "left", "right"][Math.floor(Math.random() * 4)] : animateFrom;
     switch (direction) {
       case "top": return { x: item.x, y: -200 };
       case "bottom": return { x: item.x, y: window.innerHeight + 200 };
@@ -152,27 +151,36 @@ const columns = useMedia(
   };
 
   return (
-    <div ref={containerRef} className={styles.list}>
-      {grid.map((item) => (
-        <div
-          key={item.id}
-          data-key={item.id}
-          className={styles.itemWrapper}
-          style={{ width: item.w, height: item.h, position: "absolute" }}
-          onClick={() => item.url && window.open(item.url, "_blank", "noopener")}
-          onMouseEnter={(e) => handleMouseEnter(e, item)}
-          onMouseLeave={(e) => handleMouseLeave(e, item)}
-        >
-          <Image
-            src={item.img}
-            alt={`Poster ${item.id}`}
-            fill
-            style={{ objectFit: "cover", borderRadius: "12px" }}
-            draggable={false}
-          />
-          {colorShiftOnHover && <div className={styles.colorOverlay} />}
+    <div className="relative">
+      {/* Loading overlay */}
+      {!imagesReady && (
+        <div className="absolute inset-0 flex items-center justify-center bg-black/70 z-50">
+          <div className="loader"></div>
         </div>
-      ))}
+      )}
+
+      <div ref={containerRef} className={styles.list} style={{ opacity: imagesReady ? 1 : 0, transition: "opacity 0.5s ease" }}>
+        {grid.map((item) => (
+          <div
+            key={item.id}
+            data-key={item.id}
+            className={styles.itemWrapper}
+            style={{ width: item.w, height: item.h, position: "absolute" }}
+            onClick={() => item.url && window.open(item.url, "_blank", "noopener")}
+            onMouseEnter={(e) => handleMouseEnter(e, item)}
+            onMouseLeave={(e) => handleMouseLeave(e, item)}
+          >
+            <Image
+              src={item.img}
+              alt={`Poster ${item.id}`}
+              fill
+              style={{ objectFit: "cover", borderRadius: "12px" }}
+              draggable={false}
+            />
+            {colorShiftOnHover && <div className={styles.colorOverlay} />}
+          </div>
+        ))}
+      </div>
     </div>
   );
 };

@@ -1,10 +1,8 @@
-/* Container for the Masonry grid */
 .list {
   position: relative;
   width: 100%;
 }
 
-/* Individual grid item wrapper */
 .itemWrapper {
   position: absolute;
   left: 0;
@@ -16,34 +14,25 @@
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
 }
 
-/* Overlay for hover color shift */
 .colorOverlay {
   position: absolute;
   inset: 0;
-  /* Soft warm overlay to match light beige theme */
-  background: linear-gradient(
-    45deg,
-    rgba(248, 238, 220, 0.2),  /* light beige */
-    rgba(255, 245, 210, 0.2)   /* slightly warmer beige */
-  );
+  background: linear-gradient(45deg, rgba(255, 243, 221, 0.5), rgba(200, 200, 200, 0.3));
   opacity: 0;
   pointer-events: none;
   border-radius: 12px;
-  transition: opacity 0.25s ease;
 }
 
+.loader {
+  border: 6px solid #f3f3f3; /* light gray */
+  border-top: 6px solid #f8eedc; /* beige accent */
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
 
-
-/* Body wrapper for background theme */
-.masonryWrapper {
-  min-height: 100vh;
-  width: 100%;
-  font-family: sans-serif;
-  color: #f8eedc;
-  position: relative;
-  background: linear-gradient(to bottom, #000000, #0f0f0f, #292929);
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  overflow-x: hidden;
-  padding-bottom: 8rem; /* same as pb-32 */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
 }
