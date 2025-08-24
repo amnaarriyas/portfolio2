@@ -1,0 +1,49 @@
+/* Container for the Masonry grid */
+.list {
+  position: relative;
+  width: 100%;
+}
+
+/* Individual grid item wrapper */
+.itemWrapper {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  will-change: transform, width, height;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Overlay for hover color shift */
+.colorOverlay {
+  position: absolute;
+  inset: 0;
+  /* Soft warm overlay to match light beige theme */
+  background: linear-gradient(
+    45deg,
+    rgba(248, 238, 220, 0.2),  /* light beige */
+    rgba(255, 245, 210, 0.2)   /* slightly warmer beige */
+  );
+  opacity: 0;
+  pointer-events: none;
+  border-radius: 12px;
+  transition: opacity 0.25s ease;
+}
+
+
+
+/* Body wrapper for background theme */
+.masonryWrapper {
+  min-height: 100vh;
+  width: 100%;
+  font-family: sans-serif;
+  color: #f8eedc;
+  position: relative;
+  background: linear-gradient(to bottom, #000000, #0f0f0f, #292929);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  overflow-x: hidden;
+  padding-bottom: 8rem; /* same as pb-32 */
+}
