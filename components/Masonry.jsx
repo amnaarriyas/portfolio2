@@ -38,21 +38,6 @@ const useMeasure = () => {
   return [ref, size];
 };
 
-// Preload images
-const preloadImages = async (urls) => {
-  if (typeof window === "undefined") return;
-  await Promise.all(
-    urls.map(
-      (src) =>
-        new Promise((resolve) => {
-          const img = new window.Image();
-          img.src = src;
-          img.onload = img.onerror = () => resolve();
-        })
-    )
-  );
-};
-
 const Masonry = ({
   items,
   ease = "power3.out",
@@ -65,7 +50,6 @@ const Masonry = ({
   colorShiftOnHover = false,
   gutter = 16,
 }) => {
-  // Responsive columns: 2 on mobile, 3–6 on desktops
   const columns = useMedia(
     ["(min-width:1800px)", "(min-width:1500px)", "(min-width:1200px)", "(min-width:900px)"],
     [6, 5, 4, 3],
@@ -73,11 +57,9 @@ const Masonry = ({
   );
 
   const [containerRef, { width }] = useMeasure();
-  const [imagesReady, setImagesReady] = useState(false);
+  const [loadedCount, setLoadedCount] = useState(0);
 
-  useEffect(() => {
-    preloadImages(items.map((i) => i.img)).then(() => setImagesReady(true));
-  }, [items]);
+  const imagesReady = loadedCount >= items.length;
 
   const { grid, containerHeight } = useMemo(() => {
     if (!width || !items.length) return { grid: [], containerHeight: 0 };
@@ -152,7 +134,7 @@ const Masonry = ({
 
   return (
     <div className="relative">
-      {/* Loading overlay */}
+      {/* Loader overlay */}
       {!imagesReady && (
         <div className="absolute inset-0 flex items-center justify-center bg-black/70 z-50">
           <div className="loader"></div>
@@ -176,6 +158,7 @@ const Masonry = ({
               fill
               style={{ objectFit: "cover", borderRadius: "12px" }}
               draggable={false}
+              onLoad={() => setLoadedCount((prev) => prev + 1)}
             />
             {colorShiftOnHover && <div className={styles.colorOverlay} />}
           </div>
