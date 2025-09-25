@@ -3,6 +3,30 @@ import Image from "next/image";
 
 export default function CaseStudies() {
   const caseStudies = [
+        {
+      title: "TEDxPondicherry University",
+      href: "/case-studies/TEDxPU",
+      thumbnail: "/images/placeholder.jpg",
+      tags: ["Motion", "After Effects", "Animation"],
+      description:
+        "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
+    },
+    {
+      title: "Qissa",
+      href: "/case-studies/Qissa",
+      thumbnail: "/images/placeholder.jpg",
+      tags: ["Motion", "After Effects", "Animation"],
+      description:
+        "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
+    },
+        {
+      title: "Kanchivaram",
+      href: "/case-studies/Kanchivaram",
+      thumbnail: "/images/placeholder.jpg",
+      tags: ["Motion", "After Effects", "Animation"],
+      description:
+        "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
+    },
     {
       title: "Conversion AB – CRO Design",
       href: "/case-studies/Conversion-AB",

@@ -22,12 +22,8 @@ export default function ConversionABBrandIdentity() {
           </p>
 
           <div className="mt-6 flex gap-4 flex-wrap">
-            <div className="bg-[#f5e8dd] text-black px-3 py-1 rounded-md font-semibold">Role: Product Designer (UI/UX)</div>
-            <div className="bg-[#f5e8dd] text-black px-3 py-1 rounded-md font-semibold">Focus: Logo Rebranding, Brand Identity, Interactive Storytelling</div>
-          </div>
-
-          <div className="mt-6 flex gap-3">
-            <a href="https://your-framer-link.com" target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-[#f5e8dd] text-black rounded-md font-medium">View Interactive Site</a>
+            <div className="text-sm text-[#d9d0bf]">Role: Product Designer (UI/UX)</div>
+            <div className="text-sm text-[#d9d0bf]">Focus: Logo Rebranding, Brand Identity, Interactive Storytelling</div>
           </div>
         </div>
 
