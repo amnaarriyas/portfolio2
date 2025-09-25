@@ -124,7 +124,7 @@ export default function ConversionABCaseStudy() {
           </p>
 
           <div className="mt-6 flex gap-4 items-center">
-            <div className="bg-[#f5e8dd] text-black px-3 py-1 rounded-md font-semibold">Role: Product Designer (UI/UX)</div>
+            <div className="text-sm text-[#d9d0bf]">Role: Product Designer (UI/UX)</div>
             <div className="text-sm text-[#d9d0bf]">Focus: CRO-driven E-commerce Redesigns</div>
           </div>
 
