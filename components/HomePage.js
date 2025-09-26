@@ -102,7 +102,7 @@ export default function HomePage() {
             className="absolute inset-0 w-full h-full object-contain"
           />
           <span className="font-clash relative text-[#060606] text-base sm:text-lg">
-            Recents
+             Recents
           </span>
         </div>
 
@@ -186,7 +186,7 @@ export default function HomePage() {
 
       {/* Floating Connect Button */}
       <a
-        href="mailto:your@email.com"
+        href="mailto:amnariyaskk@gmail.com"
         className="
           font-clash font-normal fixed bottom-6 right-6
           bg-[#1c1c1c] text-[#f8eedc]
@@ -199,7 +199,7 @@ export default function HomePage() {
           z-50
         "
       >
-        Let’s <br /> Connect!
+        Say <br /> Hello!
       </a>
     </div>
   );
