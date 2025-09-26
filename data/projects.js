@@ -3,24 +3,24 @@
 // Shown on the homepage "Recents" list
 export const recents = [
   {
-    title: "FixMyStore – Product Branding & Poster Series",
-    link: "/case-studies/fixmystore",
+    title: "FixMyStore",
+    link: "/case-studies/FMS",
   },
   {
-    title: "TEDx Farook College – Event Branding & Design",
-    link: "/case-studies/tedx-farook",
+    title: "TEDx Farook College",
+    link: "/case-studies/TEDxFC",
   },
   {
-    title: "Kanchivaram Sarees – E-commerce Website",
-    link: "/case-studies/kanchivaram",
+    title: "Kanchivaram Sarees",
+    link: "/case-studies/Kanchivaram",
   },
   {
-    title: "Qissa – Branding & Motion",
-    link: "/case-studies/qissa",
+    title: "Qissa",
+    link: "/case-studies/Qissa",
   },
   {
-    title: "Conversion AB – CRO Redesign Highlights",
-    link: "/case-studies/conversion-ab",
+    title: "Conversion AB",
+    link: "/case-studies/Conversion-AB",
   },
 ];
 
