@@ -1,8 +1,6 @@
 import '../styles/globals.css';
 import { Instrument_Serif } from 'next/font/google';
 import localFont from 'next/font/local';
-import Link from "next/link";
-import { recents } from "../data/projects";
 
 
 

@@ -17,21 +17,33 @@ export default function TEDxFarookCaseStudy() {
       <header className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center mb-12">
         <div className="md:col-span-2">
           <h1 className="font-clash text-4xl md:text-5xl leading-tight">
-            TEDxFarookCollege – Design & Branding
+            TEDxFarookCollege
           </h1>
           <p className="mt-4 text-[#d9d0bf] max-w-2xl">
-            Theme: <strong>Nouka (Boat)</strong> – Malabar’s Connection with Water & Voyages.
+            Theme: <strong>Dhow (Boat)</strong> – Malabar’s Connection with Water & Voyages.
           </p>
 
           <div className="mt-6 flex gap-3">
-            <a href="#process" className="px-4 py-2 bg-[#f5e8dd] text-black rounded-md font-medium">See Process</a>
-            <a href="#outcomes" className="px-4 py-2 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD]">View Outcomes</a>
+            <a href="#process" className="px-4 py-2 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD]">See Process</a>
+          </div>
+
+          {/* Small hero gallery */}
+          <div className="mt-6 grid grid-cols-3 gap-3 max-w-lg">
+            <div className="rounded-md overflow-hidden border border-[#F5E8DD]/8">
+              <img src="/images/tedxfc/hero-thumb-1.png" alt="poster thumb" className="w-full h-24 object-cover" />
+            </div>
+            <div className="rounded-md overflow-hidden border border-[#F5E8DD]/8">
+              <img src="/images/tedxfc/hero-thumb-2.png" alt="stage thumb" className="w-full h-24 object-cover" />
+            </div>
+            <div className="rounded-md overflow-hidden border border-[#F5E8DD]/8">
+              <img src="/images/tedxfc/hero-thumb-3.png" alt="mockup thumb" className="w-full h-24 object-cover" />
+            </div>
           </div>
         </div>
 
         <div className="hidden md:block">
           <div className="rounded-2xl bg-[#111111] p-4 border border-[#F5E8DD]/10 shadow-lg">
-            <img src="/images/tedx/hero-poster.png" alt="TEDx poster" className="w-full h-56 object-cover rounded-md" />
+            <img src="/images/tedxfc/idback.png" alt="TEDx poster" className="w-full object-cover rounded-md" />
           </div>
         </div>
       </header>
@@ -40,15 +52,29 @@ export default function TEDxFarookCaseStudy() {
       <section className="mb-12">
         <h2 className="font-clash text-2xl mb-3">Project Overview</h2>
         <p className="text-[#d9d0bf] max-w-prose">
-          As part of TEDxFarookCollege Season 2, I led the <strong>design & branding</strong> for the event themed “Nouka.” The goal was to visually express Malabar’s deep connection with water and voyages while staying true to TEDx guidelines.
+          As part of TEDxFarookCollege Season 2, I led the <strong>design & branding</strong> for the event themed “Dhow.” The goal was to visually express Malabar’s deep connection with water and voyages while staying true to TEDx guidelines.
         </p>
+
+        <div className="mt-6 grid md:grid-cols-2 gap-6">
+          <div className="rounded-2xl overflow-hidden border border-[#F5E8DD]/10">
+            <img src="/images/tedxfc/theme1.png" alt="Dhow moodboard" className="w-full object-cover rounded-xl" />
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-[#F5E8DD]/10">
+            <img src="/images/tedxfc/theme2.png" alt="Key artwork" className="w-full object-cover rounded-xl" />
+          </div>
+        </div>
       </section>
 
       {/* Objectives */}
       <section className="mb-12">
         <h2 className="font-clash text-2xl mb-6">Objectives</h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {["Unified Brand Identity", "Express Nouka Theme", "Align with TEDx Guidelines", "Create Print + Digital Collaterals"].map((obj, idx) => (
+          {[
+            "Unified Brand Identity",
+            "Express Dhow Theme",
+            "Align with TEDx Guidelines",
+            "Create Print + Digital Collaterals",
+          ].map((obj, idx) => (
             <div key={idx} className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-4 text-center">
               <p className="text-sm text-[#f8eedc] font-medium">{obj}</p>
             </div>
@@ -63,34 +89,66 @@ export default function TEDxFarookCaseStudy() {
           <p className="text-[#d9d0bf]">Product Designer (UI/UX) – Led design direction, visual identity creation, and development of both digital and print assets.</p>
         </div>
 
-        <div className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-6">
-          <h3 className="font-clash text-xl mb-3">Tools Used</h3>
-          <p className="text-[#d9d0bf]">Figma, Photoshop, Illustrator</p>
-        </div>
+        
       </section>
 
       {/* Process */}
       <section id="process" className="mb-12">
         <h2 className="font-clash text-2xl mb-6">Design Process</h2>
         <div className="grid gap-6">
-          <div className="bg-[#111111] rounded-2xl p-6 border border-[#F5E8DD]/10">
-            <h4 className="font-clash text-lg mb-2">Theme Research</h4>
-            <p className="text-[#d9d0bf]">Studied Malabar’s cultural history and boat motifs to root the theme in authenticity.</p>
+          {/* Step 1 */}
+          <div className="bg-[#111111] rounded-2xl p-6 border border-[#F5E8DD]/10 grid md:grid-cols-2 gap-6 items-center">
+            <div>
+              <h4 className="font-clash text-lg mb-2">Theme Research & Moodboard</h4>
+              <p className="text-[#d9d0bf]">Researched Malabar’s culture, history, and boat motifs to gather inspiration, then created a comprehensive moodboard.</p>
+            </div>
+            <div className="rounded-md overflow-hidden">
+              <img src="/images/tedxfc/research.png" alt="Research & Moodboard" className="w-full object-cover rounded-md" />
+            </div>
           </div>
 
-          <div className="bg-[#111111] rounded-2xl p-6 border border-[#F5E8DD]/10">
-            <h4 className="font-clash text-lg mb-2">Moodboard</h4>
-            <p className="text-[#d9d0bf]">Compiled inspirations around waves, boats, and the TEDx palette to guide creative direction.</p>
+          {/* Step 2 */}
+          <div className="bg-[#111111] rounded-2xl p-6 border border-[#F5E8DD]/10 grid md:grid-cols-2 gap-6 items-center">
+            <div>
+              <h4 className="font-clash text-lg mb-2">Important Places of Malabar</h4>
+              <p className="text-[#d9d0bf]">Sketched <strong>Wayanad Churam</strong> & <strong>Kappad Beach</strong> for the theme reveal, which became central to the theme identity.</p>
+            </div>
+            <div className="rounded-md overflow-hidden">
+              <img src="/images/tedxfc/moodboard-2.png" alt="Wayanad & Kappad sketches" className="w-full object-cover rounded-md" />
+            </div>
           </div>
 
-          <div className="bg-[#111111] rounded-2xl p-6 border border-[#F5E8DD]/10">
-            <h4 className="font-clash text-lg mb-2">Visual Identity</h4>
-            <p className="text-[#d9d0bf]">Crafted logo lockups, defined colors/typography, and integrated wave/boat motifs consistently.</p>
+          {/* Step 3 */}
+          <div className="bg-[#111111] rounded-2xl p-6 border border-[#F5E8DD]/10 grid md:grid-cols-2 gap-6 items-center">
+            <div>
+              <h4 className="font-clash text-lg mb-2">Landmarks of Malabar</h4>
+              <p className="text-[#d9d0bf]">Created sketches of <strong>Ponnani Harbour</strong> and <strong>Valiyangadi</strong> to further strengthen the cultural storytelling of the theme.</p>
+            </div>
+            <div className="rounded-md overflow-hidden">
+              <img src="/images/tedxfc/moodboard-3.png" alt="Ponnani & Valiyangadi sketches" className="w-full object-cover rounded-md" />
+            </div>
           </div>
 
-          <div className="bg-[#111111] rounded-2xl p-6 border border-[#F5E8DD]/10">
-            <h4 className="font-clash text-lg mb-2">Deliverables</h4>
-            <p className="text-[#d9d0bf]">Designed posters, social media assets, ID cards, T-shirts, banners, and stage mockups.</p>
+          {/* Step 4 */}
+          <div className="bg-[#111111] rounded-2xl p-6 border border-[#F5E8DD]/10 grid md:grid-cols-2 gap-6 items-center">
+            <div>
+              <h4 className="font-clash text-lg mb-2">Speaker Reveal Templates</h4>
+              <p className="text-[#d9d0bf]">Developed a consistent visual template to reveal speakers, ensuring brand coherence across announcements.</p>
+            </div>
+            <div className="rounded-md overflow-hidden">
+              <img src="/images/tedxfc/speakers.png" alt="Speaker reveal template" className="w-full object-cover rounded-md" />
+            </div>
+          </div>
+
+          {/* Step 5 */}
+          <div className="bg-[#111111] rounded-2xl p-6 border border-[#F5E8DD]/10 grid md:grid-cols-2 gap-6 items-center">
+            <div>
+              <h4 className="font-clash text-lg mb-2">ID Cards</h4>
+              <p className="text-[#d9d0bf]">Designed ID cards for different categories of participants and organizers in alignment with the TEDx theme.</p>
+            </div>
+            <div className="rounded-md overflow-hidden">
+              <img src="/images/tedxfc/id.png" alt="ID card designs" className="w-full object-cover rounded-md" />
+            </div>
           </div>
         </div>
       </section>
@@ -98,28 +156,42 @@ export default function TEDxFarookCaseStudy() {
       {/* Challenges */}
       <section className="mb-12">
         <h2 className="font-clash text-2xl mb-6">Challenges</h2>
-        <div className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-6">
-          <p className="text-[#d9d0bf]">Balancing strict TEDx branding guidelines while embedding strong cultural storytelling around the “Nouka” theme.</p>
+        <div className="grid md:grid-cols-2 gap-6">
+          <div className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-6">
+            <p className="text-[#d9d0bf]">Balancing strict TEDx branding guidelines while embedding strong cultural storytelling around the “Dhow” theme.</p>
+          </div>
         </div>
       </section>
 
       {/* Outcomes */}
       <section id="outcomes" className="mb-12">
         <h2 className="font-clash text-2xl mb-6">Outcomes & Impact</h2>
-        <ul className="list-disc list-inside text-[#d9d0bf] space-y-2">
-          <li>Consistent brand identity across all touchpoints.</li>
-          <li>Positive feedback from organizers & audience.</li>
-          <li>Helped the event stand out among regional TEDx events.</li>
-        </ul>
+        <div className="grid md:grid-cols-3 gap-6 mb-6">
+          <div className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-4">
+            <p className="text-[#d9d0bf]">Consistent brand identity across all touchpoints.</p>
+          </div>
+          <div className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-4">
+            <p className="text-[#d9d0bf]">Positive feedback from organizers & audience.</p>
+          </div>
+          <div className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-4">
+            <p className="text-[#d9d0bf]">Event stood out among regional TEDx events.</p>
+          </div>
+        </div>
       </section>
 
       {/* Learnings */}
       <section className="mb-12">
         <h2 className="font-clash text-2xl mb-6">Key Learnings</h2>
         <div className="grid md:grid-cols-3 gap-4">
-          {["Balancing global & local design.", "Cultural research enhances storytelling.", "Consistency builds recall."].map((l, idx) => (
+          {[
+            "Balancing global & local design.",
+            "Cultural research enhances storytelling.",
+            "Consistency builds recall.",
+          ].map((l, idx) => (
             <div key={idx} className="bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl p-4">
-              <p className="text-sm text-[#f8eedc]">{l}</p>
+              <div className="flex items-center gap-3">
+                <p className="text-sm text-[#f8eedc]">{l}</p>
+              </div>
             </div>
           ))}
         </div>

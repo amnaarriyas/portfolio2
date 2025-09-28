@@ -54,7 +54,7 @@ export default function CaseStudies() {
     {
       title: "TEDxFarookCollege",
       href: "/case-studies/TEDxFC",
-      thumbnail: "/images/placeholder.jpg",
+      thumbnail: "/images/tedxfc/hero-poster.png",
       tags: ["Motion", "After Effects", "Animation"],
       description:
         "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
