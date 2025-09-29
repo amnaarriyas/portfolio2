@@ -1,61 +1,55 @@
 import React from "react";
 import Link from "next/link";
 
-// Conversion AB - CRO Design Work page (single-file React component)
-// Tailwind classes match the homepage theme provided by the user.
-
 const clients = [
   {
     key: "face-shop-uae",
-    title: "Face Shop UAE",
-    problem: "Overwhelming product detail pages causing low add-to-cart rates.",
+    title: "The Face Shop UAE",
+    problem: "Product detail pages felt overwhelming, leading to low add-to-cart rates.",
     solution:
-      "Introduced clearer product hierarchy, high-contrast CTAs, and simplified mobile layout. Reduced cognitive load and improved action affordance.",
-    beforeImg: "/images/clients/faceshop-before.png",
-    afterImg: "/images/clients/faceshop-after.png",
+      "Redesigned the product hierarchy, introduced high-contrast CTAs, and simplified the mobile layout — reducing cognitive load and making purchase actions more intuitive.",
+    afterImg: "/images/Cab-Cl/TFS.png",
   },
   {
     key: "superpanda",
     title: "Superpanda",
-    problem: "Unclear product discovery and a confusing category flow.",
+    problem: "Shoppers struggled with product discovery due to unclear category flows.",
     solution:
-      "Restructured category navigation, added quick filters and persistent cart preview to improve discovery and retention.",
-    beforeImg: "/images/clients/superpanda-before.png",
-    afterImg: "/images/clients/superpanda-after.png",
+      "Restructured navigation, added quick filters, and implemented a persistent cart preview — enabling easier discovery and smoother retention.",
+    afterImg: "/images/Cab-Cl/Superpanda.png",
   },
   {
     key: "waterscience",
     title: "WaterScience",
-    problem: "Low trust signals on product pages for high-ticket items.",
+    problem: "High-value items lacked trust signals, reducing buyer confidence.",
     solution:
-      "Added trust badges, clear warranty & delivery info, and product comparison helpers to increase confidence.",
-    beforeImg: "/images/clients/waterscience-before.png",
-    afterImg: "/images/clients/waterscience-after.png",
+      "Introduced trust badges, clear warranty & delivery details, and comparison helpers — strengthening credibility and conversion confidence.",
+    afterImg: "/images/Cab-Cl/waterscience.png",
   },
   {
     key: "care-n-cure",
     title: "Care n Cure Qatar",
-    problem: "High checkout abandonments due to long forms and unclear costs.",
+    problem: "Checkout abandonment was high due to long forms and unclear costs.",
     solution:
-      "Streamlined checkout to 2-step flow, showed transparent shipping/tax breakdown, and introduced guest checkout.",
+      "Streamlined checkout into a 2-step flow, added transparent shipping/tax breakdown, and enabled guest checkout — cutting friction at the final step.",
     beforeImg: "/images/clients/caren-cure-before.png",
     afterImg: "/images/clients/caren-cure-after.png",
   },
   {
     key: "sitteer",
     title: "Sitteer",
-    problem: "Homepage not converting — unclear value proposition.",
+    problem: "Homepage lacked a clear value proposition and failed to drive conversions.",
     solution:
-      "Reworked hero messaging, introduced social proof modules and concise CTAs; created focused landing flows for campaigns.",
+      "Redesigned the hero messaging, added social proof modules, and created focused landing flows with concise CTAs to better communicate value.",
     beforeImg: "/images/clients/sitteer-before.png",
     afterImg: "/images/clients/sitteer-after.png",
   },
   {
     key: "emper-perfumes",
     title: "Emper Perfumes",
-    problem: "Product images & descriptions weren't optimized for mobile shoppers.",
+    problem: "Product visuals and descriptions weren’t optimized for mobile shoppers.",
     solution:
-      "Optimized image loading, improved copy hierarchy, and added scent notes/usage tips to increase engagement.",
+      "Enhanced image loading, refined copy hierarchy, and added scent notes/usage tips — boosting mobile engagement and purchase intent.",
     beforeImg: "/images/clients/emper-before.png",
     afterImg: "/images/clients/emper-after.png",
   },
@@ -79,25 +73,19 @@ function ClientMiniCase({ client }) {
   return (
     <article className="bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl overflow-hidden shadow p-6 flex flex-col md:flex-row gap-6">
       <div className="w-full md:w-1/3 flex-shrink-0">
-        {/* image placeholders - replace with next/image for optimization */}
-        <div className="grid grid-cols-2 gap-2">
-          <img src={client.beforeImg} alt={`${client.title} before`} className="w-full h-28 object-cover rounded-md border" />
-          <img src={client.afterImg} alt={`${client.title} after`} className="w-full h-28 object-cover rounded-md border" />
+        <div className="grid grid-cols-1 gap-2">
+          <img src={client.afterImg} alt={`${client.title} after`} className="w-full object-cover rounded-md border" />
         </div>
       </div>
 
       <div className="flex-1">
         <h3 className="font-clash text-2xl text-[#F5E8DD]">{client.title}</h3>
         <dl className="mt-3 text-[#d9d0bf]">
-          <dt className="font-semibold">Problem</dt>
+          <dt className="font-semibold">Challenge</dt>
           <dd className="mb-3">{client.problem}</dd>
-          <dt className="font-semibold">Solution</dt>
+          <dt className="font-semibold">Approach</dt>
           <dd>{client.solution}</dd>
         </dl>
-
-        <div className="mt-4 flex gap-3">
-          <Link href={`#${client.key}`} className="px-4 py-2 bg-[#f5e8dd] text-black rounded-md font-medium">View details</Link>
-        </div>
       </div>
     </article>
   );
@@ -120,7 +108,8 @@ export default function ConversionABCaseStudy() {
         <div className="md:col-span-2">
           <h1 className="font-clash text-4xl md:text-5xl leading-tight">Conversion AB – CRO Design Work</h1>
           <p className="mt-4 text-[#d9d0bf] max-w-2xl">
-            Redesigning e-commerce platforms for higher conversions. Focused on user-centered, persuasive and data-backed design decisions across product pages, checkout and funnels.
+            Transforming e-commerce platforms into higher-converting experiences.  
+            Focused on user-centered, persuasive, and data-backed redesigns across product pages, checkout, and entire funnels.
           </p>
 
           <div className="mt-6 flex gap-4 items-center">
@@ -130,12 +119,11 @@ export default function ConversionABCaseStudy() {
 
           <div className="mt-6 flex gap-3">
             <a href="#process" className="px-4 py-2 bg-[#f5e8dd] text-black rounded-md font-medium">See process</a>
-            <a href="#clients" className="px-4 py-2 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD]">View client work</a>
+            <a href="#clients" className="px-4 py-2 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD]">Browse client work</a>
           </div>
         </div>
 
         <div className="hidden md:block">
-          {/* Hero mockup collage placeholder */}
           <div className="rounded-2xl bg-[#111111] p-4 border border-[#F5E8DD]/10 shadow-lg">
             <img src="/images/case-hero-collage.png" alt="collage" className="w-full h-56 object-cover rounded-md" />
           </div>
@@ -146,7 +134,9 @@ export default function ConversionABCaseStudy() {
       <section className="mb-10">
         <h2 className="font-clash text-2xl mb-3">Context</h2>
         <p className="text-[#d9d0bf] max-w-prose">
-          At Conversion AB, I led multiple e-commerce redesigns with a clear focus: improving conversion rates through quick experiments, heuristic improvements and research-backed redesigns. Projects ranged from quick wins shipped in sprints to full funnel redesigns with A/B testing and analytics instrumentation.
+          At Conversion AB, I led e-commerce redesigns with a clear mission:  
+          boost conversions through rapid experiments, heuristic improvements, and research-backed design.  
+          Projects ranged from quick wins to full-funnel transformations supported by A/B testing and analytics.
         </p>
       </section>
 
@@ -155,16 +145,18 @@ export default function ConversionABCaseStudy() {
         <div className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-6">
           <h3 className="font-clash text-xl">My Role & Responsibilities</h3>
           <ul className="mt-4 list-inside list-disc text-[#d9d0bf] space-y-2">
-            <li>Conducted UX / CRO audits for client websites</li>
+            <li>Conducted UX & CRO audits for e-commerce websites</li>
             <li>Identified pain points & funnel drop-offs using analytics</li>
-            <li>Designed CRO-focused redesigns for homepage, PDP, checkout & nav</li>
-            <li>Collaborated with analytics & dev teams to test solutions</li>
+            <li>Redesigned homepages, product pages, checkout flows, and navigation</li>
+            <li>Worked with dev & analytics teams to validate solutions via A/B tests</li>
           </ul>
         </div>
 
         <div className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-6">
           <h3 className="font-clash text-xl">Tools & Methods</h3>
-          <p className="mt-3 text-[#d9d0bf]">Google Analytics / GA4, Hotjar, Optimizely / VWO, Figma, Jira, and lightweight user testing.</p>
+          <p className="mt-3 text-[#d9d0bf]">
+            Google Analytics / GA4, Hotjar, Optimizely / VWO, Figma, Jira, and lightweight user testing.
+          </p>
         </div>
       </section>
 
@@ -174,28 +166,23 @@ export default function ConversionABCaseStudy() {
 
         <div className="grid gap-6">
           <Step number={1} title="Audit & Insights">
-            Usability review, funnel analytics, session recordings and heuristic evaluation to find quick wins and deeper issues.
+            Usability reviews, funnel analytics, and session recordings revealed friction points and opportunities.
           </Step>
-
           <Step number={2} title="Hypothesis Building">
-            Define measurable hypotheses (e.g. "Make primary CTA more prominent will increase add-to-cart rate by X%"), identify success metrics and instrumentation needs.
+            Defined measurable hypotheses, success metrics, and instrumentation to validate design changes.
           </Step>
-
           <Step number={3} title="Redesign">
-            Low-fi wireframes → high-fidelity UI in Figma. Design system tokens used for rapid variants. Focus on clarity, hierarchy and persuasive elements.
+            Created wireframes and high-fidelity UI in Figma, focusing on clarity, hierarchy, and persuasion.
           </Step>
-
           <Step number={4} title="Test & Iterate">
-            A/B experiments with analytics tracking, collect results, iterate and roll out winners. Low-risk feature flags for phased rollouts.
+            Ran A/B experiments, analyzed results, and scaled winning solutions via phased rollouts.
           </Step>
         </div>
-
-        <p className="mt-6 text-sm text-[#d9d0bf]">*Visualize this as a timeline or flow graphic in your final portfolio — a simple horizontal stepper works well.*</p>
       </section>
 
       {/* Client Showcase */}
       <section id="clients" className="mb-12">
-        <h2 className="font-clash text-2xl mb-6">Client Redesigns (Showcase)</h2>
+        <h2 className="font-clash text-2xl mb-6">Client Redesigns</h2>
 
         <div className="grid gap-6">
           {clients.map((c) => (
@@ -208,9 +195,9 @@ export default function ConversionABCaseStudy() {
       <section className="mb-12 bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-6">
         <h2 className="font-clash text-2xl">Key Takeaways</h2>
         <ul className="mt-4 list-disc list-inside text-[#d9d0bf] space-y-2">
-          <li>Designed CRO improvements across <strong>6+</strong> e-commerce platforms.</li>
-          <li>Consistently improved usability, trust and engagement through focused design changes.</li>
-          <li>Proved impact with measurable A/B results and analytics-driven decision making.</li>
+          <li>Delivered CRO improvements across <strong>6+ e-commerce platforms</strong>.</li>
+          <li>Improved usability, trust, and engagement through focused design changes.</li>
+          <li>Validated impact with measurable A/B testing and analytics insights.</li>
         </ul>
       </section>
 
@@ -218,16 +205,22 @@ export default function ConversionABCaseStudy() {
       <section className="mt-8 mb-20 grid md:grid-cols-2 gap-8 items-center">
         <div>
           <h3 className="font-clash text-2xl">Reflection</h3>
-          <p className="mt-3 text-[#d9d0bf] max-w-prose">This project helped me refine the ability to align design with measurable business outcomes — showing how focused design can directly impact revenue and user satisfaction.</p>
+          <p className="mt-3 text-[#d9d0bf] max-w-prose">
+            This work strengthened my ability to connect design with measurable business outcomes —  
+            showing how thoughtful design can directly influence revenue and customer satisfaction.
+          </p>
         </div>
 
         <div className="flex flex-col gap-3">
-          <Link href="/case-studies" className="px-5 py-3 bg-[#f5e8dd] text-black rounded-md text-center font-medium">Explore More Case Studies</Link>
-          <a href="mailto:your@email.com" className="px-5 py-3 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD] text-center">Let’s Collaborate</a>
+          <Link href="/case-studies" className="px-5 py-3 bg-[#f5e8dd] text-black rounded-md text-center font-medium">
+            Explore More Case Studies
+          </Link>
+          <a href="mailto:your@email.com" className="px-5 py-3 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD] text-center">
+            Let’s Collaborate
+          </a>
         </div>
       </section>
 
-      {/* Footer small */}
       <footer className="pt-8 pb-20 text-sm text-[#bfb3a0]">
         © {new Date().getFullYear()} Conversion AB — CRO Design Work
       </footer>
