@@ -86,13 +86,13 @@ export default function ConversionABBrandIdentity() {
       {/* Visual Showcase */}
       <section className="mb-12">
         <h2 className="font-clash text-2xl mb-6">Visual Showcase</h2>
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-6 center">
           <img src="/images/Cab-Br/logos.png" alt="Logo evolution" className="rounded-md border" />
           <img src="/images/Cab-Br/col.png" alt="Brand system colors & typography" className="rounded-md border" />
 <iframe
   src="https://specific-basis-031902.framer.app/"
   title="Framer site preview"
-  className="rounded-md border w-full h-[650px]"
+  className="rounded-md border w-full h-[700px]"
   loading="lazy"
 ></iframe>
         </div>
