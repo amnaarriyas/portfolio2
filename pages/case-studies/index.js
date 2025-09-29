@@ -38,7 +38,7 @@ export default function CaseStudies() {
     {
       title: "Brand Identity of Conversion AB",
       href: "/case-studies/CAB-Branding",
-      thumbnail: "/images/placeholder.jpg",
+      thumbnail: "/images/Cab-Br/brand-hero.png",
       tags: ["Branding", "Illustrator", "Figma"],
       description:
         "Rebranding CRO to be simple, engaging, and relatable.",

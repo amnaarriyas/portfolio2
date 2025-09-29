@@ -8,9 +8,6 @@ export default function ConversionABBrandIdentity() {
       <nav className="flex items-center gap-4 text-sm mb-8">
         <Link href="/" className="text-[#d9d0bf] hover:underline">Home</Link>
         <span className="opacity-40">/</span>
-        <Link href="/case-studies" className="text-[#d9d0bf] hover:underline">Case Studies</Link>
-        <span className="opacity-40">/</span>
-        <span className="font-clash text-[#F5E8DD]">Conversion AB – Brand Identity</span>
       </nav>
 
       {/* Hero Section */}
@@ -29,7 +26,7 @@ export default function ConversionABBrandIdentity() {
 
         <div className="hidden md:block">
           <div className="rounded-2xl bg-[#111111] p-4 border border-[#F5E8DD]/10 shadow-lg">
-            <img src="/images/brand-hero.png" alt="New logo & interactive site" className="w-full h-56 object-cover rounded-md" />
+            <img src="/images/Cab-Br/brand-hero.png" alt="New logo & interactive site" className="w-full h-56 object-cover rounded-md" />
           </div>
         </div>
       </header>
@@ -41,7 +38,7 @@ export default function ConversionABBrandIdentity() {
           CRO is often seen as jargon-heavy. We needed a brand identity and an interactive way to show how it works in real-world terms.
         </p>
         <div className="mt-4">
-          <img src="/images/brand-before-after.png" alt="Old vs new logo" className="w-full max-w-lg rounded-md border" />
+          <img src="/images/Cab-Br/Branding.png"  className="w-full max-w-lg rounded-md border" />
         </div>
       </section>
 
@@ -66,7 +63,7 @@ export default function ConversionABBrandIdentity() {
           </div>
         </div>
         <div className="mt-6">
-          <a href="https://your-framer-link.com" target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-[#f5e8dd] text-black rounded-md font-medium">View the Interactive Framer Site</a>
+          <a href="https://specific-basis-031902.framer.app/" target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-[#f5e8dd] text-black rounded-md font-medium">View the Interactive Framer Site</a>
         </div>
       </section>
 
@@ -90,13 +87,16 @@ export default function ConversionABBrandIdentity() {
       <section className="mb-12">
         <h2 className="font-clash text-2xl mb-6">Visual Showcase</h2>
         <div className="grid md:grid-cols-3 gap-6">
-          <img src="/images/logo-evolution.png" alt="Logo evolution" className="rounded-md border" />
-          <img src="/images/brand-system.png" alt="Brand system colors & typography" className="rounded-md border" />
-          <img src="/images/framer-preview.png" alt="Framer site preview" className="rounded-md border" />
+          <img src="/images/Cab-Br/logos.png" alt="Logo evolution" className="rounded-md border" />
+          <img src="/images/Cab-Br/col.png" alt="Brand system colors & typography" className="rounded-md border" />
+<iframe
+  src="https://specific-basis-031902.framer.app/"
+  title="Framer site preview"
+  className="rounded-md border w-full h-[650px]"
+  loading="lazy"
+></iframe>
         </div>
-        <div className="mt-6">
-          <a href="https://your-framer-link.com" target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-[#f5e8dd] text-black rounded-md font-medium">Visit the Interactive Framer Site</a>
-        </div>
+
       </section>
 
       {/* Reflection / Closing */}

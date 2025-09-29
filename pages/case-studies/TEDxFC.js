@@ -8,9 +8,6 @@ export default function TEDxFarookCaseStudy() {
       <nav className="flex items-center gap-4 text-sm mb-8">
         <Link href="/" className="text-[#d9d0bf] hover:underline">Home</Link>
         <span className="opacity-40">/</span>
-        <Link href="/case-studies" className="text-[#d9d0bf] hover:underline">Case Studies</Link>
-        <span className="opacity-40">/</span>
-        <span className="font-clash text-[#F5E8DD]">TEDxFarookCollege – Design & Branding</span>
       </nav>
 
       {/* Hero Section */}
