@@ -11,9 +11,6 @@ export default function TedxPondicherryCaseStudy() {
       <nav className="flex items-center gap-4 text-sm mb-8">
         <Link href="/" className="text-[#d9d0bf] hover:underline">Home</Link>
         <span className="opacity-40">/</span>
-        <Link href="/case-studies" className="text-[#d9d0bf] hover:underline">Case Studies</Link>
-        <span className="opacity-40">/</span>
-        <span className="font-clash text-[#F5E8DD]">TEDxPondicherry University – Design & Branding</span>
       </nav>
 
       {/* Hero Section */}
@@ -71,7 +68,7 @@ export default function TedxPondicherryCaseStudy() {
         <h2 className="font-clash text-2xl mb-6">Deliverables</h2>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-xl p-4">
-            <img src="/images/tedxpondicherry-poster.png" alt="Posters" className="w-full h-40 object-cover rounded-md mb-3" />
+            <img src="/images/tedxpu/1.png" alt="Posters" className="w-full h-40 object-cover rounded-md mb-3" />
             <h4 className="font-clash text-lg text-[#F5E8DD]">Posters & Event Banners</h4>
           </div>
           <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-xl p-4">
