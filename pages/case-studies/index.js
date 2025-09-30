@@ -14,15 +14,7 @@ export default function CaseStudies() {
     {
       title: "Qissa",
       href: "/case-studies/Qissa",
-      thumbnail: "/images/placeholder.jpg",
-      tags: ["Motion", "After Effects", "Animation"],
-      description:
-        "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
-    },
-        {
-      title: "Kanchivaram",
-      href: "/case-studies/Kanchivaram",
-      thumbnail: "/images/kanchi/hero.png",
+      thumbnail: "/images/qissa/hero.png",
       tags: ["Motion", "After Effects", "Animation"],
       description:
         "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
@@ -55,6 +47,14 @@ export default function CaseStudies() {
       title: "TEDxFarookCollege",
       href: "/case-studies/TEDxFC",
       thumbnail: "/images/tedxfc/hero-poster.png",
+      tags: ["Motion", "After Effects", "Animation"],
+      description:
+        "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
+    },
+     {
+      title: "Kanchivaram",
+      href: "/case-studies/Kanchivaram",
+      thumbnail: "/images/kanchi/hero.png",
       tags: ["Motion", "After Effects", "Animation"],
       description:
         "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
