@@ -67,10 +67,7 @@ export default function FixMyStoreCaseStudy() {
             <h3 className="font-clash text-lg mb-2">CRO Education</h3>
             <p className="text-[#d9d0bf]">Explained trust, clarity, and urgency with simple visual storytelling.</p>
           </div>
-          <div className="bg-[#0e0e0e] border border-[#F5E8DD]/10 rounded-2xl p-6">
-            <h3 className="font-clash text-lg mb-2">Poster Series</h3>
-            <p className="text-[#d9d0bf]">Breakdowns of strong vs. weak design across core e-commerce flows.</p>
-          </div>
+
         </div>
       </section>
 
