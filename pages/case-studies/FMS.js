@@ -8,9 +8,7 @@ export default function FixMyStoreCaseStudy() {
       <nav className="flex items-center gap-4 text-sm mb-8">
         <Link href="/" className="text-[#d9d0bf] hover:underline">Home</Link>
         <span className="opacity-40">/</span>
-        <Link href="/case-studies" className="text-[#d9d0bf] hover:underline">Case Studies</Link>
-        <span className="opacity-40">/</span>
-        <span className="font-clash text-[#F5E8DD]">FixMyStore – CRO Analysis Tool</span>
+
       </nav>
 
       {/* Hero */}
@@ -21,14 +19,13 @@ export default function FixMyStoreCaseStudy() {
             Designed during my role at Conversion AB, FixMyStore helps e-commerce brands identify and fix conversion-blocking design issues in a simple, engaging, and visual way.
           </p>
           <div className="mt-6 flex gap-3">
-            <a href="#" className="px-5 py-3 bg-[#f5e8dd] text-black rounded-md font-medium">Try FixMyStore</a>
-            <a href="#" className="px-5 py-3 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD]">View Live Demo</a>
+            <a href="https://fixmystore.com/" className="px-5 py-3 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD]">Try FixMyStore</a>
           </div>
         </div>
 
         <div className="hidden md:block">
           <div className="rounded-2xl bg-[#111111] p-4 border border-[#F5E8DD]/10 shadow-lg">
-            <img src="/images/fixmystore-hero.png" alt="FixMyStore mockup" className="w-full h-56 object-cover rounded-md" />
+            <img src="/images/fms/hero.png" alt="FixMyStore mockup" className="w-full h-56 object-cover rounded-md" />
           </div>
         </div>
       </header>
@@ -78,17 +75,29 @@ export default function FixMyStoreCaseStudy() {
       </section>
 
       {/* Poster Series */}
-      <section className="mb-12">
-        <h2 className="font-clash text-2xl mb-6">Poster Series Spotlight</h2>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {["product", "cart", "collection", "home"].map((poster) => (
-            <div key={poster} className="rounded-lg overflow-hidden bg-[#111] border border-[#F5E8DD]/10">
-              <img src={`/images/fixmystore-${poster}.png`} alt={`${poster} poster`} className="w-full h-40 object-cover" />
-              <div className="p-2 text-center text-sm text-[#d9d0bf] capitalize">{poster} page</div>
-            </div>
-          ))}
+     <section className="mb-12">
+  <h2 className="font-clash text-2xl mb-6">Poster Series Spotlight</h2>
+
+  <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
+    {Array.from({ length: 14 }, (_, i) => i + 1).map((num) => (
+      <div
+        key={num}
+        className="rounded-lg overflow-hidden bg-[#111] border border-[#F5E8DD]/10"
+      >
+        <div className="aspect-[1080/1350] w-full bg-black">
+          <img
+            src={`/images/fms/${num}.png`}
+            alt={`Poster ${num}`}
+            className="w-full h-full object-contain"
+          />
         </div>
-      </section>
+      </div>
+    ))}
+  </div>
+</section>
+
+
+
 
       {/* Impact */}
       <section className="mb-12">
@@ -108,7 +117,7 @@ export default function FixMyStoreCaseStudy() {
             <p className="text-[#d9d0bf]">I designed the FixMyStore logo and visual system to make the tool approachable yet professional.</p>
           </div>
           <div className="rounded-2xl bg-[#111111] p-4 border border-[#F5E8DD]/10 shadow-lg">
-            <img src="/images/fixmystore-logo.png" alt="FixMyStore logo" className="w-full h-32 object-contain" />
+            <img src="/images/fms/logo.png" alt="FixMyStore logo" className="w-full h-32 object-contain" />
           </div>
         </div>
       </section>

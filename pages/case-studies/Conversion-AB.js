@@ -32,8 +32,7 @@ const clients = [
     problem: "Checkout abandonment was high due to long forms and unclear costs.",
     solution:
       "Streamlined checkout into a 2-step flow, added transparent shipping/tax breakdown, and enabled guest checkout — cutting friction at the final step.",
-    beforeImg: "/images/clients/caren-cure-before.png",
-    afterImg: "/images/clients/caren-cure-after.png",
+    afterImg: "/images/Cab-Cl/cnc.png",
   },
   {
     key: "sitteer",
@@ -41,8 +40,7 @@ const clients = [
     problem: "Homepage lacked a clear value proposition and failed to drive conversions.",
     solution:
       "Redesigned the hero messaging, added social proof modules, and created focused landing flows with concise CTAs to better communicate value.",
-    beforeImg: "/images/clients/sitteer-before.png",
-    afterImg: "/images/clients/sitteer-after.png",
+    afterImg: "/images/Cab-Cl/sitteer.png",
   },
   {
     key: "emper-perfumes",
@@ -50,8 +48,7 @@ const clients = [
     problem: "Product visuals and descriptions weren’t optimized for mobile shoppers.",
     solution:
       "Enhanced image loading, refined copy hierarchy, and added scent notes/usage tips — boosting mobile engagement and purchase intent.",
-    beforeImg: "/images/clients/emper-before.png",
-    afterImg: "/images/clients/emper-after.png",
+    afterImg: "/images/Cab-Cl/emper.png",
   },
 ];
 
@@ -98,9 +95,6 @@ export default function ConversionABCaseStudy() {
       <nav className="flex items-center gap-4 text-sm mb-8">
         <Link href="/" className="text-[#d9d0bf] hover:underline">Home</Link>
         <span className="opacity-40">/</span>
-        <Link href="/case-studies" className="text-[#d9d0bf] hover:underline">Case Studies</Link>
-        <span className="opacity-40">/</span>
-        <span className="font-clash text-[#F5E8DD]">Conversion AB – CRO Design Work</span>
       </nav>
 
       {/* Hero */}
@@ -123,11 +117,7 @@ export default function ConversionABCaseStudy() {
           </div>
         </div>
 
-        <div className="hidden md:block">
-          <div className="rounded-2xl bg-[#111111] p-4 border border-[#F5E8DD]/10 shadow-lg">
-            <img src="/images/case-hero-collage.png" alt="collage" className="w-full h-56 object-cover rounded-md" />
-          </div>
-        </div>
+      
       </header>
 
       {/* Context */}

@@ -30,7 +30,7 @@ export default function CaseStudies() {
     {
       title: "Conversion AB – CRO Design",
       href: "/case-studies/Conversion-AB",
-      thumbnail: "/images/placeholder.jpg", // ✅ replace later
+      thumbnail: "/images/Cab-Cl/hero.png", // ✅ replace later
       tags: ["UI/UX", "Figma", "Clarity", "User Research"],
       description:
         "A CRO-focused redesign helping e-commerce brands maximize conversions with data-driven design decisions.",
@@ -46,7 +46,7 @@ export default function CaseStudies() {
     {
       title: "Fix My Store",
       href: "/case-studies/FMS",
-      thumbnail: "/images/placeholder.jpg",
+      thumbnail: "/images/fms/hero.png",
       tags: ["Motion", "After Effects", "Animation"],
       description:
         "Immersive motion design project bringing a brand’s story to life with fluid animations.",

@@ -24,11 +24,7 @@ export default function ConversionABBrandIdentity() {
           </div>
         </div>
 
-        <div className="hidden md:block">
-          <div className="rounded-2xl bg-[#111111] p-4 border border-[#F5E8DD]/10 shadow-lg">
-            <img src="/images/Cab-Br/brand-hero.png" alt="New logo & interactive site" className="w-full h-56 object-cover rounded-md" />
-          </div>
-        </div>
+      
       </header>
 
       {/* Challenge */}
@@ -70,7 +66,7 @@ export default function ConversionABBrandIdentity() {
       {/* Process */}
       <section className="mb-12">
         <h2 className="font-clash text-2xl mb-4">Process</h2>
-        <p className="text-[#d9d0bf] max-w-prose">Discovery → Moodboards → Logo concepts → Final system. Framer prototypes → Iterations → Final animated narrative.</p>
+        <p className="text-[#d9d0bf] max-w-prose">Discovery → Moodboards → Logo concepts → Final system.<br></br> Framer prototypes → Iterations → Final animated narrative.</p>
       </section>
 
       {/* Outcome */}
