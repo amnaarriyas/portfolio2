@@ -8,9 +8,7 @@ export default function KanchivaramCaseStudy() {
       <nav className="flex items-center gap-4 text-sm mb-8">
         <Link href="/" className="text-[#d9d0bf] hover:underline">Home</Link>
         <span className="opacity-40">/</span>
-        <Link href="/case-studies" className="text-[#d9d0bf] hover:underline">Case Studies</Link>
-        <span className="opacity-40">/</span>
-        <span className="font-clash text-[#F5E8DD]">Kanchivaram Sarees – E-Commerce Website</span>
+
       </nav>
 
       {/* Hero */}
@@ -22,14 +20,14 @@ export default function KanchivaramCaseStudy() {
           </p>
 
           <div className="mt-6 flex gap-3">
-            <a href="#showcase" className="px-4 py-2 bg-[#f5e8dd] text-black rounded-md font-medium">View Showcase</a>
+            <a href="https://kanchivaram.in/" className="px-4 py-2 bg-[#f5e8dd] text-black rounded-md font-medium">Visit Store</a>
             <a href="#process" className="px-4 py-2 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD]">See Process</a>
           </div>
         </div>
 
         <div className="hidden md:block">
           <div className="rounded-2xl bg-[#111111] p-4 border border-[#F5E8DD]/10 shadow-lg">
-            <img src="/images/kanchi/hero-collage.png" alt="Kanchivaram hero mockup" className="w-full h-56 object-cover rounded-md" />
+            <img src="/images/kanchi/hero.png" alt="Kanchivaram hero mockup" className="w-full h-56 object-cover rounded-md" />
           </div>
         </div>
       </header>
@@ -81,11 +79,7 @@ export default function KanchivaramCaseStudy() {
           <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl p-6">
             <h4 className="font-clash text-lg mb-2">b. WordPress Development</h4>
             <p className="text-[#d9d0bf] text-sm mb-4">Implemented WooCommerce with a custom theme tailored for luxury e-commerce. Integrated payment gateways, review systems and performance optimizations for large images.</p>
-            <div className="grid md:grid-cols-3 gap-4 mt-4">
-              <img src="/images/kanchi/category-filter.png" alt="Category filter" className="w-full h-36 object-cover rounded-md" />
-              <img src="/images/kanchi/payment-screen.png" alt="Payment screen" className="w-full h-36 object-cover rounded-md" />
-              <img src="/images/kanchi/reviews.png" alt="Reviews" className="w-full h-36 object-cover rounded-md" />
-            </div>
+
           </div>
 
           {/* Visual Identity */}
@@ -94,8 +88,10 @@ export default function KanchivaramCaseStudy() {
             <p className="text-[#d9d0bf] text-sm mb-4">Developed a palette inspired by silk and gold, chose type pairings for elegance & legibility, and created UI patterns that highlight textile detail.</p>
             <div className="flex gap-4 items-center">
               <div className="w-28 h-16 rounded-md bg-gradient-to-r from-[#c8a15b] to-[#f3e6c9] border" />
+                            <div className="w-28 h-16 rounded-md bg-gradient-to-r from-[#0E2100] to-[#0E3111] border" />
+
               <div className="w-28 h-16 rounded-md bg-[#f5e8dd] border" />
-              <img src="/images/kanchi/moodboard.png" alt="Moodboard" className="h-16 rounded-md object-cover" />
+
             </div>
           </div>
         </div>
@@ -114,21 +110,17 @@ export default function KanchivaramCaseStudy() {
 
       {/* Showcase */}
       <section id="showcase" className="mb-12">
-        <h2 className="font-clash text-2xl mb-6">What to Showcase</h2>
         <div className="grid md:grid-cols-3 gap-6">
           <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl p-4">
-            <h4 className="font-clash text-lg mb-3">Homepage</h4>
-            <img src="/images/kanchi/homepage.png" alt="Homepage" className="w-full h-40 object-cover rounded-md" />
+            <img src="/images/kanchi/1.png" className="w-full h-40 object-cover rounded-md" />
           </div>
 
           <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl p-4">
-            <h4 className="font-clash text-lg mb-3">Product Detail</h4>
-            <img src="/images/kanchi/product.png" alt="Product page" className="w-full h-40 object-cover rounded-md" />
+            <img src="/images/kanchi/2.png"  className="w-full h-40 object-cover rounded-md" />
           </div>
 
           <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl p-4">
-            <h4 className="font-clash text-lg mb-3">Checkout Flow</h4>
-            <img src="/images/kanchi/checkout.png" alt="Checkout" className="w-full h-40 object-cover rounded-md" />
+            <img src="/images/kanchi/3.png"  className="w-full h-40 object-cover rounded-md" />
           </div>
         </div>
       </section>

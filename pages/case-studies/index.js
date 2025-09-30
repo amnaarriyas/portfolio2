@@ -22,7 +22,7 @@ export default function CaseStudies() {
         {
       title: "Kanchivaram",
       href: "/case-studies/Kanchivaram",
-      thumbnail: "/images/placeholder.jpg",
+      thumbnail: "/images/kanchi/hero.png",
       tags: ["Motion", "After Effects", "Animation"],
       description:
         "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
