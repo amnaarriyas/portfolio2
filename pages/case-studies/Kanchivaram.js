@@ -123,18 +123,21 @@ export default function KanchivaramCaseStudy() {
 
       {/* Showcase */}
       <section id="showcase" className="mb-12">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {[1, 2, 3].map((n) => (
-            <div key={n} className="bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl p-4">
-              <img
-                src={`/images/kanchi/${n}.png`}
-                className="w-full aspect-[4/3] object-cover rounded-md"
-                alt={`Showcase ${n}`}
-              />
-            </div>
-          ))}
-        </div>
-      </section>
+  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    {[1, 2, 3].map((n) => (
+      <div
+        key={n}
+        className="bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl p-4 flex items-center justify-center"
+      >
+        <img
+          src={`/images/kanchi/${n}.png`}
+          className="w-full h-auto max-h-72 object-contain rounded-md"
+          alt={`Showcase ${n}`}
+        />
+      </div>
+    ))}
+  </div>
+</section>
 
       {/* Closing */}
       <section className="mt-8 mb-20 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
