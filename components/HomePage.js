@@ -15,34 +15,36 @@ function shuffleArray(arr) {
 
 export default function HomePage() {
   const leftTags = [
-    "Life is good",
-    "All is well",
-    "Colors are a bit overrated",
-    "Being a little crazy is a blessing",
-    "Minimalism matters",
-    "Keep it simple",
-    "Kindness is always a solution",
-    "Embrace the chaos",
-    "Stay curious",
-    "Never stop learning",
-    "Keep pushing boundaries",
-    "Stay humble",
-  ];
+  "Less, but better",
+  "Balance over excess",
+  "Space speaks louder",
+  "Quiet power",
+  "Details matter",
+  "Calm in the chaos",
+  "Intentional choices",
+  "Shadows and light",
+  "Elegance in restraint",
+  "Minimal, not empty",
+  "Silence is design too",
+  "Structure creates freedom",
+];
+
 
   const rightTags = [
-    "Creativity first",
-    "Trust the process",
-    "Simplicity wins",
-    "Enjoy little things",
-    "Design with love",
-    "Stay curious",
-    "Never stop learning",
-    "Keep pushing boundaries",
-    "Stay humble",
-    "Embrace the chaos",
-    "Keep it simple",
-    "Kindness is always a solution",
-  ];
+  "More is more",
+  "Clash with purpose",
+  "Bold beats safe",
+  "Celebrate the loud",
+  "Design without apology",
+  "Texture tells stories",
+  "Color is chaos, and chaos is good",
+  "Maximal mood",
+  "Layer it up",
+  "Break the grid",
+  "Drama is a detail",
+  "Rules are suggestions",
+];
+
 
   const leftRow = [...leftTags, ...shuffleArray(leftTags)];
   const rightRow = [...rightTags, ...shuffleArray(rightTags)];
