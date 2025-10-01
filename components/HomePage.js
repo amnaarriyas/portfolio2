@@ -63,13 +63,14 @@ export default function HomePage() {
         {/* Navbar */}
         <nav className="absolute top-0 left-0 w-full flex justify-start md:justify-end items-center px-6 md:px-8 py-6 text-l z-10">
           <a
-            href="/about"
+            href="/about/index"
             className="font-clash font-normal ml-0 md:ml-6 hover:opacity-80"
           >
             About
           </a>
           <a
-            href="#resume"
+            href="/resume.pdf"
+             download="Amna_Riyas_Resume.pdf"
             className="font-clash font-normal ml-6 hover:opacity-80"
           >
             Resume
