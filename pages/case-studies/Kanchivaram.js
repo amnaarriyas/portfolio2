@@ -8,7 +8,6 @@ export default function KanchivaramCaseStudy() {
       <nav className="flex flex-wrap items-center gap-2 text-sm mb-8">
         <Link href="/" className="text-[#d9d0bf] hover:underline">Home</Link>
         <span className="opacity-40">/</span>
-        <span>Kanchivaram Sarees</span>
       </nav>
 
       {/* Hero */}

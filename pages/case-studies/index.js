@@ -3,10 +3,18 @@ import Image from "next/image";
 
 export default function CaseStudies() {
   const caseStudies = [
+    {
+      title: "Brand Identity of Conversion AB",
+      href: "/case-studies/CAB-Branding",
+      thumbnail: "/images/Cab-Br/brand-hero.png",
+      tags: ["Branding", "Illustrator", "Figma"],
+      description:
+        "Rebranding CRO to be simple, engaging, and relatable.",
+    },
         {
       title: "TEDxPondicherry University",
       href: "/case-studies/TEDxPU",
-      thumbnail: "/images/placeholder.jpg",
+      thumbnail: "/images/tedxpu/hero.png",
       tags: ["Motion", "After Effects", "Animation"],
       description:
         "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
@@ -27,14 +35,7 @@ export default function CaseStudies() {
       description:
         "A CRO-focused redesign helping e-commerce brands maximize conversions with data-driven design decisions.",
     },
-    {
-      title: "Brand Identity of Conversion AB",
-      href: "/case-studies/CAB-Branding",
-      thumbnail: "/images/Cab-Br/brand-hero.png",
-      tags: ["Branding", "Illustrator", "Figma"],
-      description:
-        "Rebranding CRO to be simple, engaging, and relatable.",
-    },
+    
     {
       title: "Fix My Store",
       href: "/case-studies/FMS",

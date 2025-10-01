@@ -29,7 +29,7 @@ export default function TedxPondicherryCaseStudy() {
 
         <div className="hidden md:block">
           <div className="rounded-2xl bg-[#111111] p-4 border border-[#F5E8DD]/10 shadow-lg">
-            <img src="/images/tedxpondicherry-hero.png" alt="TEDxPondicherry Hero Collage" className="w-full h-56 object-cover rounded-md" />
+            <img src="/images/tedxpu/hero.png" alt="TEDxPondicherry Hero Collage" className="w-full h-56 object-cover rounded-md" />
           </div>
         </div>
       </header>
@@ -66,24 +66,22 @@ export default function TedxPondicherryCaseStudy() {
       {/* Deliverables */}
       <section id="deliverables" className="mb-12">
         <h2 className="font-clash text-2xl mb-6">Deliverables</h2>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-xl p-4">
-            <img src="/images/tedxpu/1.png" alt="Posters" className="w-full h-40 object-cover rounded-md mb-3" />
-            <h4 className="font-clash text-lg text-[#F5E8DD]">Posters & Event Banners</h4>
-          </div>
-          <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-xl p-4">
-            <img src="/images/tedxpondicherry-social.png" alt="Social Media" className="w-full h-40 object-cover rounded-md mb-3" />
-            <h4 className="font-clash text-lg text-[#F5E8DD]">Social Media Creatives</h4>
-          </div>
-          <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-xl p-4">
-            <img src="/images/tedxpondicherry-tshirt.png" alt="T-shirts" className="w-full h-40 object-cover rounded-md mb-3" />
-            <h4 className="font-clash text-lg text-[#F5E8DD]">Branded T-shirts</h4>
-          </div>
-          <div className="bg-[#111111] border border-[#F5E8DD]/10 rounded-xl p-4">
-            <img src="/images/tedxpondicherry-id.png" alt="ID cards" className="w-full h-40 object-cover rounded-md mb-3" />
-            <h4 className="font-clash text-lg text-[#F5E8DD]">ID Cards</h4>
-          </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4">
+    {Array.from({ length: 8 }, (_, i) => i + 1).map((num) => (
+      <div
+        key={num}
+        className="rounded-lg overflow-hidden bg-[#111] border border-[#F5E8DD]/10"
+      >
+        <div className="aspect-[1080/1350] w-full bg-black">
+          <img
+            src={`/images/tedxpu/${num}.png`}
+            alt={`Poster ${num}`}
+            className="w-full h-full object-contain"
+          />
         </div>
+      </div>
+    ))}
+  </div>
       </section>
 
       {/* Process */}
