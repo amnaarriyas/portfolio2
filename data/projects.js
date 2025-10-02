@@ -19,7 +19,7 @@ export const recents = [
     link: "/case-studies/Qissa",
   },
   {
-    title: "Conversion AB",
+    title: "CRO Redesigns",
     link: "/case-studies/Conversion-AB",
   },
 ];
