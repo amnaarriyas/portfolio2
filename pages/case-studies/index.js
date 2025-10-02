@@ -4,61 +4,61 @@ import Image from "next/image";
 export default function CaseStudies() {
   const caseStudies = [
     {
-      title: "Brand Identity of Conversion AB",
+      title: "Conversion AB – Brand Identity",
       href: "/case-studies/CAB-Branding",
       thumbnail: "/images/Cab-Br/brand-hero.png",
-      tags: ["Branding", "Illustrator", "Figma"],
+      tags: ["Branding", "Figma", "Illustrator"],
       description:
-        "Rebranding CRO to be simple, engaging, and relatable.",
-    },
-        {
-      title: "TEDxPondicherry University",
-      href: "/case-studies/TEDxPU",
-      thumbnail: "/images/tedxpu/hero.png",
-      tags: ["Motion", "After Effects", "Animation"],
-      description:
-        "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
+        "A fresh, minimal-yet-bold rebrand that humanized CRO while keeping it strategic and professional.",
     },
     {
-      title: "Qissa",
+      title: "TEDx Pondicherry University",
+      href: "/case-studies/TEDxPU",
+      thumbnail: "/images/tedxpu/hero.png",
+      tags: ["Event Branding", "Figma", "Illustrator", "Photoshop"],
+      description:
+        "Crafted a vibrant identity for the theme ‘Rues’—bridging culture, streets, and storytelling across all event touchpoints.",
+    },
+    {
+      title: "Qissa Motion Identity",
       href: "/case-studies/Qissa",
       thumbnail: "/images/qissa/hero.png",
-      tags: ["Motion", "After Effects", "Animation"],
+      tags: ["Motion Design", "Rive", "Illustrator"],
       description:
-        "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
+        "Brought Qissa’s brand to life with expressive motion graphics and dynamic logo animations.",
     },
     {
       title: "Conversion AB – CRO Design",
       href: "/case-studies/Conversion-AB",
-      thumbnail: "/images/Cab-Cl/hero.png", // ✅ replace later
-      tags: ["UI/UX", "Figma", "Clarity", "User Research"],
+      thumbnail: "/images/Cab-Cl/hero.png",
+      tags: ["UI/UX", "User Research", "Figma"],
       description:
-        "A CRO-focused redesign helping e-commerce brands maximize conversions with data-driven design decisions.",
-    },
-    
-    {
-      title: "Fix My Store",
-      href: "/case-studies/FMS",
-      thumbnail: "/images/fms/hero.png",
-      tags: ["Motion", "After Effects", "Animation"],
-      description:
-        "Immersive motion design project bringing a brand’s story to life with fluid animations.",
+        "Designed a CRO-focused e-commerce flow—data-driven, conversion-optimized, and user-friendly.",
     },
     {
-      title: "TEDxFarookCollege",
+  title: "Fix My Store",
+  href: "/case-studies/FMS",
+  thumbnail: "/images/fms/hero.png",
+  tags: ["Logo Design", "UI/UX", "Posters"],
+  description:
+    "Redesigned the brand’s identity with a clean logo, refined UI elements, and a set of posters that tied the visual story together.",
+},
+
+    {
+      title: "TEDx Farook College",
       href: "/case-studies/TEDxFC",
       thumbnail: "/images/tedxfc/hero-poster.png",
-      tags: ["Motion", "After Effects", "Animation"],
+      tags: ["Event Branding", "After Effects", "Illustrator"],
       description:
-        "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
+        "Designed cohesive event branding for ‘Nouka,’ blending Malabar’s cultural narrative with TEDx’s global identity.",
     },
-     {
-      title: "Kanchivaram",
+    {
+      title: "Kanchivaram Sarees E-Commerce",
       href: "/case-studies/Kanchivaram",
       thumbnail: "/images/kanchi/hero.png",
-      tags: ["Motion", "After Effects", "Animation"],
+      tags: ["WordPress", "Woo Commerce", "UX/UI"],
       description:
-        "Translate the theme into a consistent, culturally rooted identity across print, digital, and stage design while aligning with TEDx guidelines.",
+        "Built a seamless luxury shopping experience online, balancing traditional heritage with modern usability.",
     },
   ];
 
@@ -76,12 +76,12 @@ export default function CaseStudies() {
           Case Studies
         </h1>
         <p className="text-base text-[#d3c6b0] leading-relaxed">
-          A curated selection of projects showcasing design systems, user
-          experience improvements, and creative brand transformations.
+          A curated mix of branding, UX, and motion projects—where minimalism
+          meets expressive storytelling.
         </p>
       </div>
 
-      {/* Grid of case study cards */}
+      {/* Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
         {caseStudies.map((study, idx) => (
           <Link key={idx} href={study.href}>
@@ -92,7 +92,7 @@ export default function CaseStudies() {
                 hover:scale-[1.03] hover:shadow-2xl flex flex-col h-full
               "
             >
-              {/* Thumbnail with overlay */}
+              {/* Thumbnail */}
               <div className="relative w-full h-52 sm:h-60 lg:h-72 overflow-hidden">
                 <Image
                   src={study.thumbnail}

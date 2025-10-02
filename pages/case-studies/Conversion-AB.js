@@ -3,53 +3,54 @@ import Link from "next/link";
 
 const clients = [
   {
-    key: "face-shop-uae",
-    title: "The Face Shop UAE",
-    problem: "Product detail pages felt overwhelming, leading to low add-to-cart rates.",
-    solution:
-      "Redesigned the product hierarchy, introduced high-contrast CTAs, and simplified the mobile layout — reducing cognitive load and making purchase actions more intuitive.",
-    afterImg: "/images/Cab-Cl/TFS.png",
-  },
-  {
-    key: "superpanda",
-    title: "Superpanda",
-    problem: "Shoppers struggled with product discovery due to unclear category flows.",
-    solution:
-      "Restructured navigation, added quick filters, and implemented a persistent cart preview — enabling easier discovery and smoother retention.",
-    afterImg: "/images/Cab-Cl/Superpanda.png",
-  },
-  {
-    key: "waterscience",
-    title: "WaterScience",
-    problem: "High-value items lacked trust signals, reducing buyer confidence.",
-    solution:
-      "Introduced trust badges, clear warranty & delivery details, and comparison helpers — strengthening credibility and conversion confidence.",
-    afterImg: "/images/Cab-Cl/waterscience.png",
-  },
-  {
-    key: "care-n-cure",
-    title: "Care n Cure Qatar",
-    problem: "Checkout abandonment was high due to long forms and unclear costs.",
-    solution:
-      "Streamlined checkout into a 2-step flow, added transparent shipping/tax breakdown, and enabled guest checkout — cutting friction at the final step.",
-    afterImg: "/images/Cab-Cl/cnc.png",
-  },
-  {
-    key: "sitteer",
-    title: "Sitteer",
-    problem: "Homepage lacked a clear value proposition and failed to drive conversions.",
-    solution:
-      "Redesigned the hero messaging, added social proof modules, and created focused landing flows with concise CTAs to better communicate value.",
-    afterImg: "/images/Cab-Cl/sitteer.png",
-  },
-  {
-    key: "emper-perfumes",
-    title: "Emper Perfumes",
-    problem: "Product visuals and descriptions weren’t optimized for mobile shoppers.",
-    solution:
-      "Enhanced image loading, refined copy hierarchy, and added scent notes/usage tips — boosting mobile engagement and purchase intent.",
-    afterImg: "/images/Cab-Cl/emper.png",
-  },
+  key: "face-shop-uae",
+  title: "The Face Shop UAE",
+  problem: "Product detail pages were cluttered, leading to low add-to-cart rates.",
+  solution:
+    "Redesigned product hierarchy, simplified mobile-first layouts, and introduced high-contrast CTAs — reducing cognitive load and encouraging quicker purchase decisions.",
+  afterImg: "/images/Cab-Cl/TFS.png",
+},
+{
+  key: "superpanda",
+  title: "Superpanda",
+  problem: "Unclear category flows made product discovery difficult for shoppers.",
+  solution:
+    "Reworked navigation, added quick filters, and introduced a persistent cart preview — improving product findability and cart retention.",
+  afterImg: "/images/Cab-Cl/Superpanda.png",
+},
+{
+  key: "waterscience",
+  title: "WaterScience",
+  problem: "High-value items lacked credibility, reducing buyer confidence.",
+  solution:
+    "Integrated trust badges, detailed delivery & warranty info, and comparison helpers — boosting trust and improving conversion rates.",
+  afterImg: "/images/Cab-Cl/waterscience.png",
+},
+{
+  key: "care-n-cure",
+  title: "Care n Cure Qatar",
+  problem: "Lengthy checkout forms and unclear costs led to high abandonment.",
+  solution:
+    "Streamlined checkout into a 2-step process, clarified shipping/tax breakdowns, and enabled guest checkout — cutting friction at the final step.",
+  afterImg: "/images/Cab-Cl/cnc.png",
+},
+{
+  key: "sitteer",
+  title: "Sitteer",
+  problem: "Homepage failed to clearly communicate the brand’s value proposition.",
+  solution:
+    "Redesigned hero messaging, added social proof modules, and created focused landing flows with concise CTAs — making value communication sharper and conversion-focused.",
+  afterImg: "/images/Cab-Cl/sitteer.png",
+},
+{
+  key: "emper-perfumes",
+  title: "Emper Perfumes",
+  problem: "Mobile experience was weak due to unoptimized visuals and descriptions.",
+  solution:
+    "Enhanced mobile product pages with faster image loading, refined copy hierarchy, and added scent notes/usage tips — improving engagement and purchase intent.",
+  afterImg: "/images/Cab-Cl/emper.png",
+},
+
 ];
 
 function Step({ number, title, children }) {
