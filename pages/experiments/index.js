@@ -65,7 +65,9 @@ export default function ExperimentsPage() {
       </nav>
 
       {/* Page Title */}
-      <h1 className="text-3xl md:text-5xl font-clash mb-4">Experiments</h1>
+      <h1 className="text-3xl md:text-5xl font-clash mb-4">
+        Experiments
+      </h1>
       <p className="text-[#d9d0bf] max-w-2xl mb-12">
         A collection of playful builds, ML prototypes, and design explorations.
         Some are polished, some are raw — all are part of the process.
@@ -79,7 +81,10 @@ export default function ExperimentsPage() {
             className="bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl p-6 flex flex-col justify-between hover:border-[#F5E8DD]/30 hover:shadow-lg hover:shadow-[#f5e8dd]/10 transition"
           >
             <div className="flex-1">
-              <h3 className="font-clash text-lg mb-2">{exp.title}</h3>
+              {/* Headings */}
+              <h3 className="font-clash text-xl md:text-2xl mb-2 text-[#f8eedc] transition-colors hover:text-[#f2d5b0]">
+                {exp.title}
+              </h3>
               <p className="text-sm text-[#d9d0bf] mb-4">{exp.description}</p>
 
               {/* Tags */}
@@ -101,7 +106,7 @@ export default function ExperimentsPage() {
                 <Link
                   href={exp.live}
                   target="_blank"
-                  className="text-sm px-5 py-2 rounded-full bg-[#f2d5b0] text-[#1c1c1c] font-semibold uppercase tracking-wider shadow hover:scale-105 hover:shadow-lg transition-all duration-300"
+                  className="text-sm px-4 py-2 rounded-full border border-[#f5e8dd]/30 text-[#f8eedc] hover:bg-[#f5e8dd]/10 transition"
                 >
                   View Live
                 </Link>
@@ -110,7 +115,7 @@ export default function ExperimentsPage() {
                 <Link
                   href={exp.github}
                   target="_blank"
-                  className="text-sm px-5 py-2 rounded-full border border-[#f2d5b0] text-[#f2d5b0] font-semibold uppercase tracking-wider shadow hover:bg-[#f2d5b0] hover:text-[#1c1c1c] hover:scale-105 transition-all duration-300"
+                  className="text-sm px-4 py-2 rounded-full border border-[#f5e8dd]/30 text-[#f8eedc] hover:bg-[#f5e8dd]/10 transition"
                 >
                   View Code
                 </Link>
@@ -122,3 +127,4 @@ export default function ExperimentsPage() {
     </div>
   );
 }
+

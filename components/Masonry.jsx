@@ -50,42 +50,63 @@ const Masonry = ({
   colorShiftOnHover = false,
   gutter = 16,
 }) => {
+  const containerRef = useRef(null);
+  const [containerSize, setContainerSize] = useState({ width: 0, height: 0 });
   const columns = useMedia(
     ["(min-width:1800px)", "(min-width:1500px)", "(min-width:1200px)", "(min-width:900px)"],
     [6, 5, 4, 3],
     2
   );
 
-  const [containerRef, { width }] = useMeasure();
+  const loadedIds = useRef(new Set());
   const [loadedCount, setLoadedCount] = useState(0);
 
   const imagesReady = loadedCount >= items.length;
 
+  // Measure container width
+  useLayoutEffect(() => {
+    const updateSize = () => {
+      if (!containerRef.current) return;
+      const rect = containerRef.current.getBoundingClientRect();
+      setContainerSize({ width: rect.width, height: rect.height });
+    };
+    updateSize();
+    window.addEventListener("resize", updateSize);
+    return () => window.removeEventListener("resize", updateSize);
+  }, []);
+
+  // Calculate grid positions
   const { grid, containerHeight } = useMemo(() => {
-    if (!width || !items.length) return { grid: [], containerHeight: 0 };
+    if (!containerSize.width || !items.length) return { grid: [], containerHeight: 0 };
     const colHeights = new Array(columns).fill(0);
-    const columnWidth = (width - gutter * (columns - 1)) / columns;
-    const positioned = items.map((child) => {
-      const scaledHeight = child.height * (columnWidth / child.width);
+    const columnWidth = (containerSize.width - gutter * (columns - 1)) / columns;
+
+    const positioned = items.map((item, index) => {
+      const scaledHeight = item.height * (columnWidth / item.width);
       const col = colHeights.indexOf(Math.min(...colHeights));
       const x = col * (columnWidth + gutter);
       const y = colHeights[col];
       colHeights[col] += scaledHeight + gutter;
-      return { ...child, x, y, w: columnWidth, h: scaledHeight };
+      return { ...item, x, y, w: columnWidth, h: scaledHeight };
     });
+
     return { grid: positioned, containerHeight: Math.max(...colHeights) - gutter };
-  }, [columns, items, width, gutter]);
+  }, [columns, items, containerSize.width, gutter]);
 
+  // Set container height
   useLayoutEffect(() => {
-    if (containerRef.current) containerRef.current.style.height = `${Math.max(containerHeight, 0)}px`;
-  }, [containerHeight, containerRef]);
+    if (containerRef.current) {
+      containerRef.current.style.height = `${containerHeight}px`;
+    }
+  }, [containerHeight]);
 
+  // Animation
   const hasMounted = useRef(false);
   const getInitialPosition = (item) => {
     const rect = containerRef.current?.getBoundingClientRect();
     if (!rect) return { x: item.x, y: item.y };
-    let direction = animateFrom === "random" ? ["top", "bottom", "left", "right"][Math.floor(Math.random() * 4)] : animateFrom;
-    switch (direction) {
+    let dir = animateFrom === "random" ? ["top", "bottom", "left", "right"][Math.floor(Math.random() * 4)] : animateFrom;
+    switch (dir) {
       case "top": return { x: item.x, y: -200 };
       case "bottom": return { x: item.x, y: window.innerHeight + 200 };
       case "left": return { x: -200, y: item.y };
@@ -105,7 +126,7 @@ const Masonry = ({
         gsap.fromTo(
           selector,
           { ...from, opacity: 0, filter: blurToFocus ? "blur(10px)" : "none" },
-          { ...toProps, filter: blurToFocus ? "blur(0px)" : "none", duration: 0.8, ease: "power3.out", delay: index * stagger }
+          { ...toProps, filter: blurToFocus ? "blur(0px)" : "none", duration: 0.8, ease, delay: index * stagger }
         );
       } else {
         gsap.to(selector, { ...toProps, duration, ease, overwrite: "auto" });
@@ -114,6 +135,7 @@ const Masonry = ({
     hasMounted.current = true;
   }, [grid, imagesReady, blurToFocus, duration, ease, stagger]);
 
+  // Hover effects
   const handleMouseEnter = (e, item) => {
     const selector = `[data-key="${item.id}"]`;
     scaleOnHover && gsap.to(selector, { scale: hoverScale, duration: 0.25, ease: "power2.out" });
@@ -122,7 +144,6 @@ const Masonry = ({
       overlay && gsap.to(overlay, { opacity: 0.3, duration: 0.25 });
     }
   };
-
   const handleMouseLeave = (e, item) => {
     const selector = `[data-key="${item.id}"]`;
     scaleOnHover && gsap.to(selector, { scale: 1, duration: 0.25, ease: "power2.out" });
@@ -134,20 +155,24 @@ const Masonry = ({
 
   return (
     <div className="relative">
-      {/* Loader overlay */}
+      {/* Loader */}
       {!imagesReady && (
         <div className="absolute inset-0 flex items-center justify-center bg-black/70 z-50">
           <div className="loader"></div>
         </div>
       )}
 
-      <div ref={containerRef} className={styles.list} style={{ opacity: imagesReady ? 1 : 0, transition: "opacity 0.5s ease" }}>
+      <div
+        ref={containerRef}
+        className={styles.list}
+        style={{ opacity: imagesReady ? 1 : 0, transition: "opacity 0.5s ease" }}
+      >
         {grid.map((item) => (
           <div
             key={item.id}
             data-key={item.id}
             className={styles.itemWrapper}
-            style={{ width: item.w, height: item.h, position: "absolute" }}
+            style={{ width: item.w, height: item.h, position: "absolute", cursor: item.url ? "pointer" : "default" }}
             onClick={() => item.url && window.open(item.url, "_blank", "noopener")}
             onMouseEnter={(e) => handleMouseEnter(e, item)}
             onMouseLeave={(e) => handleMouseLeave(e, item)}
@@ -158,7 +183,12 @@ const Masonry = ({
               fill
               style={{ objectFit: "cover", borderRadius: "12px" }}
               draggable={false}
-              onLoad={() => setLoadedCount((prev) => prev + 1)}
+              onLoad={() => {
+                if (!loadedIds.current.has(item.id)) {
+                  loadedIds.current.add(item.id);
+                  setLoadedCount(loadedIds.current.size);
+                }
+              }}
             />
             {colorShiftOnHover && <div className={styles.colorOverlay} />}
           </div>

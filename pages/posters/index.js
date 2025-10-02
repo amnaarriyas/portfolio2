@@ -14,7 +14,17 @@ export async function getStaticProps() {
   const items = files.map((file, index) => {
     const absPath = path.join(postersDir, file);
     const buffer = fs.readFileSync(absPath);
-    const { width = 1000, height = 1500 } = sizeOf(buffer);
+
+    let width = 1000;
+    let height = 1500;
+
+    try {
+      const dimensions = sizeOf(buffer);
+      width = dimensions.width || width;
+      height = dimensions.height || height;
+    } catch (err) {
+      console.warn(`Failed to get size for ${file}: ${err.message}`);
+    }
 
     return {
       id: index,
@@ -27,6 +37,7 @@ export async function getStaticProps() {
 
   return { props: { items } };
 }
+
 
 export default function PostersPage({ items }) {
   return (
