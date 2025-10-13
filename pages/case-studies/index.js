@@ -23,12 +23,12 @@ export default function CaseStudies() {
         "Crafted a vibrant identity for the theme ‘Rues’—bridging culture, streets, and storytelling across all event touchpoints.",
     },
     {
-      title: "Qissa Motion Identity",
+      title: "Qissa",
       href: "/case-studies/Qissa",
       thumbnail: "/images/qissa/hero.png",
       tags: ["Motion Design", "Rive", "Illustrator"],
       description:
-        "Brought Qissa’s brand to life with expressive motion graphics and dynamic logo animations.",
+        "Brought Qissa’s brand to life with cards and an animation",
     },
     {
       title: "Conversion AB – CRO Design",
