@@ -1,7 +1,10 @@
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
 export default function CaseStudies() {
+  const [searchTerm, setSearchTerm] = useState("");
+
   const caseStudies = [
     {
       title: "Conversion AB – Brand Identity",
@@ -36,21 +39,20 @@ export default function CaseStudies() {
         "Designed a CRO-focused e-commerce flow—data-driven, conversion-optimized, and user-friendly.",
     },
     {
-  title: "Fix My Store",
-  href: "/case-studies/FMS",
-  thumbnail: "/images/fms/hero.png",
-  tags: ["Logo Design", "UI/UX", "Posters"],
-  description:
-    "Redesigned the brand’s identity with a clean logo, refined UI elements, and a set of posters that tied the visual story together.",
-},
-
+      title: "Fix My Store",
+      href: "/case-studies/FMS",
+      thumbnail: "/images/fms/hero.png",
+      tags: ["Logo Design", "UI/UX", "Posters"],
+      description:
+        "Redesigned the brand’s identity with a clean logo, refined UI elements, and a set of posters that tied the visual story together.",
+    },
     {
       title: "TEDx Farook College",
       href: "/case-studies/TEDxFC",
       thumbnail: "/images/tedxfc/hero-poster.png",
       tags: ["Event Branding", "After Effects", "Illustrator"],
       description:
-        "Designed cohesive event branding for ‘Nouka,’ blending Malabar’s cultural narrative with TEDx’s global identity.",
+        "Designed cohesive event branding for ‘Dhow’ blending Malabar’s cultural narrative with TEDx’s global identity.",
     },
     {
       title: "Kanchivaram Sarees E-Commerce",
@@ -62,6 +64,16 @@ export default function CaseStudies() {
     },
   ];
 
+  // Filter based on search term
+  const filteredStudies = caseStudies.filter(
+    (study) =>
+      study.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      study.description.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      study.tags.some((tag) =>
+        tag.toLowerCase().includes(searchTerm.toLowerCase())
+      )
+  );
+
   return (
     <section
       className="
@@ -71,69 +83,93 @@ export default function CaseStudies() {
       "
     >
       {/* Heading */}
-      <div className="text-center max-w-2xl mx-auto mb-16">
+      <div className="text-center max-w-2xl mx-auto mb-10">
         <h1 className="text-4xl sm:text-5xl font-bold mb-4 tracking-tight">
           Case Studies
         </h1>
-        <p className="text-base text-[#d3c6b0] leading-relaxed">
-          A curated mix of branding, UX, and motion projects—where minimalism
-          meets expressive storytelling.
-        </p>
+
+        {/* Search Bar */}
+        <div className="relative max-w-md mx-auto">
+          <input
+            type="text"
+            placeholder="Search case studies."
+            value={searchTerm}
+            onChange={(e) => setSearchTerm(e.target.value)}
+            className="
+              w-full px-4 py-2 rounded-full bg-[#1c1c1c] border border-[#2a2a2a]
+              text-[#f8eedc] placeholder-[#a99f8c] focus:outline-none
+              focus:ring-2 focus:ring-[#f2d5b0]/50 transition-all
+            "
+          />
+          
+        </div>
       </div>
 
       {/* Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
-        {caseStudies.map((study, idx) => (
-          <Link key={idx} href={study.href}>
-            <div
-              className="
-                group relative rounded-2xl overflow-hidden shadow-xl cursor-pointer
-                bg-[#1c1c1c] border border-[#2a2a2a] transition-transform duration-300
-                hover:scale-[1.03] hover:shadow-2xl flex flex-col h-full
-              "
-            >
-              {/* Thumbnail */}
-              <div className="relative w-full h-52 sm:h-60 lg:h-72 overflow-hidden">
-                <Image
-                  src={study.thumbnail}
-                  alt={study.title}
-                  fill
-                  className="object-cover group-hover:scale-110 transition-transform duration-500"
-                />
-                <div
-                  className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent opacity-90 group-hover:opacity-100 transition-opacity duration-300"
-                ></div>
-              </div>
+        {filteredStudies.length > 0 ? (
+          filteredStudies.map((study, idx) => (
+            <Link key={idx} href={study.href}>
+              <div
+                className="
+                  group relative rounded-2xl overflow-hidden shadow-xl cursor-pointer
+                  bg-[#1c1c1c] border border-[#2a2a2a] transition-transform duration-300
+                  hover:scale-[1.03] hover:shadow-2xl flex flex-col h-full
+                "
+              >
+                {/* Thumbnail */}
+                <div className="relative w-full h-52 sm:h-60 lg:h-72 overflow-hidden">
+                  <Image
+                    src={study.thumbnail}
+                    alt={study.title}
+                    fill
+                    className="object-cover group-hover:scale-110 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent opacity-90 group-hover:opacity-100 transition-opacity duration-300"></div>
 
-              {/* Content */}
-              <div className="p-6 flex flex-col flex-1">
-                <h2
-                  className="text-xl font-clash mb-2 group-hover:text-[#f2d5b0] transition-colors"
-                >
-                  {study.title}
-                </h2>
-                <p className="text-sm text-[#c0b29b] mb-4 leading-relaxed flex-1">
-                  {study.description}
-                </p>
+                  {/* Number Badge */}
+                  <div
+                    className="absolute top-3 left-3 bg-[#000000aa] text-[#f2d5b0]
+                    px-3 py-1 rounded-full text-sm font-semibold"
+                  >
+                    {String(idx + 1).padStart(2, "0")}
+                  </div>
+                </div>
 
-                {/* Tags */}
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  {study.tags.map((tag, i) => (
-                    <span
-                      key={i}
-                      className="
-                        bg-[#292929] text-[#f8eedc] text-xs px-3 py-1
-                        rounded-full border border-[#3a3a3a] shadow-sm
-                      "
-                    >
-                      {tag}
-                    </span>
-                  ))}
+                {/* Content */}
+                <div className="p-6 flex flex-col flex-1">
+                  <h2
+                    className="text-xl font-clash mb-2 group-hover:text-[#f2d5b0] transition-colors"
+                  >
+                    {study.title}
+                  </h2>
+                  <p className="text-sm text-[#c0b29b] mb-4 leading-relaxed flex-1">
+                    {study.description}
+                  </p>
+
+                  {/* Tags */}
+                  <div className="flex flex-wrap gap-2 mt-auto">
+                    {study.tags.map((tag, i) => (
+                      <span
+                        key={i}
+                        className="
+                          bg-[#292929] text-[#f8eedc] text-xs px-3 py-1
+                          rounded-full border border-[#3a3a3a] shadow-sm
+                        "
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
-          </Link>
-        ))}
+            </Link>
+          ))
+        ) : (
+          <p className="text-center text-[#bfae94] col-span-full">
+            No results found.
+          </p>
+        )}
       </div>
     </section>
   );
