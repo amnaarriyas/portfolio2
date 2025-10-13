@@ -129,8 +129,11 @@ export default function CaseStudies() {
 
                   {/* Number Badge */}
                   <div
-                    className="absolute top-3 left-3 bg-[#000000aa] text-[#f2d5b0]
-                    px-3 py-1 rounded-full text-sm font-semibold"
+                    className=" absolute top-3 left-3 bg-[#000000aa] text-[#f2d5b0]
+                px-3 py-1 rounded-full text-sm font-semibold
+                opacity-80 transform -translate-y-1
+                group-hover:opacity-100 group-hover:-translate-y-0
+                transition-all duration-300"
                   >
                     {String(idx + 1).padStart(2, "0")}
                   </div>
