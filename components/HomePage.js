@@ -15,36 +15,34 @@ function shuffleArray(arr) {
 
 export default function HomePage() {
   const leftTags = [
-  "Less, but better",
-  "Balance over excess",
-  "Space speaks louder",
-  "Quiet power",
-  "Details matter",
-  "Calm in the chaos",
-  "Intentional choices",
-  "Shadows and light",
-  "Elegance in restraint",
-  "Minimal, not empty",
-  "Silence is design too",
-  "Structure creates freedom",
-];
-
+    "Less, but better",
+    "Balance over excess",
+    "Space speaks louder",
+    "Quiet power",
+    "Details matter",
+    "Calm in the chaos",
+    "Intentional choices",
+    "Shadows and light",
+    "Elegance in restraint",
+    "Minimal, not empty",
+    "Silence is design too",
+    "Structure creates freedom",
+  ];
 
   const rightTags = [
-  "More is more",
-  "Clash with purpose",
-  "Bold beats safe",
-  "Celebrate the loud",
-  "Design without apology",
-  "Texture tells stories",
-  "Color is chaos, and chaos is good",
-  "Maximal mood",
-  "Layer it up",
-  "Break the grid",
-  "Drama is a detail",
-  "Rules are suggestions",
-];
-
+    "More is more",
+    "Clash with purpose",
+    "Bold beats safe",
+    "Celebrate the loud",
+    "Design without apology",
+    "Texture tells stories",
+    "Color is chaos, and chaos is good",
+    "Maximal mood",
+    "Layer it up",
+    "Break the grid",
+    "Drama is a detail",
+    "Rules are suggestions",
+  ];
 
   const leftRow = [...leftTags, ...shuffleArray(leftTags)];
   const rightRow = [...rightTags, ...shuffleArray(rightTags)];
@@ -72,7 +70,7 @@ export default function HomePage() {
           </a>
           <a
             href="/Resume.pdf"
-             download="Amna_Riyas_Resume.pdf"
+            download="Amna_Riyas_Resume.pdf"
             className="font-clash font-normal ml-6 hover:opacity-80"
           >
             Resume
@@ -95,9 +93,10 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* Recents Section */}
-      <div className="relative w-full max-w-4xl mx-auto mt-20 mb-20 px-4 sm:px-6 lg:px-8">
-        {/* Tab */}
+
+      {/* 
+      ===== Recents Section (Commented Out) =====
+      <div className="relative w-full max-w-4xl mx-auto mt-35 mb-20 px-4 sm:px-6 lg:px-8">
         <div className="absolute -top-5 right-4 sm:right-6 z-10 flex items-center justify-center w-[110px] sm:w-[135px] h-[30px] sm:h-[36px]">
           <img
             src="/images/Vector 9.svg"
@@ -105,36 +104,35 @@ export default function HomePage() {
             className="absolute inset-0 w-full h-full object-contain"
           />
           <span className="font-clash relative text-[#060606] text-base sm:text-lg">
-             Recents
+            Recents
           </span>
         </div>
 
+        <div className="border border-[#F5E8DD]/30 rounded-md overflow-hidden">
+          {recents.map((item) => (
+            <Link
+              key={item.title}
+              href={item.link}
+              className="
+                flex items-center
+                border-t first:border-t-0 border-[#F5E8DD]/20 
+                bg-white/5 hover:bg-white/10 transition-colors
+                min-h-[50px] sm:min-h-[59px] 
+                px-3 sm:px-4
+              "
+            >
+              <span className="font-clash text-[#F5E8DD]/95 text-sm sm:text-base truncate text-left">
+                {item.title}
+              </span>
+            </Link>
+          ))}
+        </div>
+      </div>
+      */}
 
-{/* Border list (data-driven) */}
-<div className="border border-[#F5E8DD]/30 rounded-md overflow-hidden">
-  {recents.map((item) => (
-    <Link
-      key={item.title}
-      href={item.link}
-      className="
-        flex items-center
-        border-t first:border-t-0 border-[#F5E8DD]/20 
-        bg-white/5 hover:bg-white/10 transition-colors
-        min-h-[50px] sm:min-h-[59px] 
-        px-3 sm:px-4
-      "
-    >
-      <span className="font-clash text-[#F5E8DD]/95 text-sm sm:text-base truncate text-left">
-        {item.title}
-      </span>
-    </Link>
-  ))}
-</div>
-
-  </div>
 
       {/* Category Cards */}
-      <div className="flex flex-wrap justify-center gap-5 sm:gap-12 mt-40 px-3 mb-40 sm:px-4">
+      <div className="flex flex-wrap justify-center gap-5 sm:gap-12 mt-20 px-3 mb-20 sm:px-4">
         {["Case Studies", "Posters", "Experiments"].map((label) => (
           <Link
             key={label}
@@ -159,7 +157,7 @@ export default function HomePage() {
       </div>
 
       {/* Thoughts / Tags Section */}
-      <div className="mt-20 mb-28 text-center px-4 relative overflow-hidden font-clash font-normal">
+      <div className="mt-40 mb-28 text-center px-4 relative overflow-hidden font-clash font-normal">
         <div className="space-y-4">
           {/* Row 1 (scroll left) */}
           <div className="flex whitespace-nowrap animate-scroll-left">
