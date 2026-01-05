@@ -83,19 +83,39 @@ export default function HomePage() {
         </div>
 
         {/* Tagline */}
-        <div className="flex justify-start px-4 md:px-0 max-w-xl mx-auto text-left pt-16 sm:pt-12 md:pt-0">
-          <p className="font-clash text-2xl sm:text-3xl md:text-4xl leading-tight sm:leading-snug md:leading-snug">
-            Designing experiences
-            <span className="block">
-              that feel as good as they look.
-            </span>
-          </p>
-        </div>
+        {/* Tagline + Positioning */}
+<div className="flex justify-start px-4 md:px-0 max-w-xl mx-auto text-left pt-16 sm:pt-12 md:pt-0">
+  <div className="space-y-6">
+    <p className="font-clash text-2xl sm:text-3xl md:text-4xl leading-tight sm:leading-snug md:leading-snug">
+      I design clear, intuitive digital -
+      <span className="block">
+        experiences that actually work.
+      </span>
+    </p>
+
+    <p className="font-clash text-base sm:text-lg leading-relaxed text-[#F5E8DD]/60 max-w-md">
+    Blends UX, UI, and development to reduce confusion and improve how people interact with products. 
+    </p>
+
+    <p className="font-clash text-xs sm:text-sm tracking-wide text-[#F5E8DD]/55">
+    Currently working as an Interaction Design Engineer. <br />
+    Available for selective freelance projects.
+    </p>
+  </div>
+</div>
+
       </div>
 
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
 
-      {/* 
-      ===== Recents Section (Commented Out) =====
+
+
+
+      {/* Recents */}
       <div className="relative w-full max-w-4xl mx-auto mt-35 mb-20 px-4 sm:px-6 lg:px-8">
         <div className="absolute -top-5 right-4 sm:right-6 z-10 flex items-center justify-center w-[110px] sm:w-[135px] h-[30px] sm:h-[36px]">
           <img
@@ -128,12 +148,12 @@ export default function HomePage() {
           ))}
         </div>
       </div>
-      */}
 
+      <br />
 
       {/* Category Cards */}
       <div className="flex flex-wrap justify-center gap-5 sm:gap-12 mt-20 px-3 mb-20 sm:px-4">
-        {["Case Studies", "Posters", "Experiments"].map((label) => (
+        {["Case Studies", "Experiments", "Posters"].map((label) => (
           <Link
             key={label}
             href={`/${label.toLowerCase().replace(" ", "-")}`}
@@ -159,7 +179,6 @@ export default function HomePage() {
       {/* Thoughts / Tags Section */}
       <div className="mt-40 mb-28 text-center px-4 relative overflow-hidden font-clash font-normal">
         <div className="space-y-4">
-          {/* Row 1 (scroll left) */}
           <div className="flex whitespace-nowrap animate-scroll-left">
             {leftRow.map((tag, idx) => (
               <span
@@ -171,7 +190,6 @@ export default function HomePage() {
             ))}
           </div>
 
-          {/* Row 2 (scroll right) */}
           <div className="flex whitespace-nowrap animate-scroll-right">
             {rightRow.map((tag, idx) => (
               <span
