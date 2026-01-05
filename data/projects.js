@@ -2,6 +2,10 @@
 
 // Shown on the homepage "Recents" list
 export const recents = [
+   {
+    title: "CRO Redesigns",
+    link: "/case-studies/Conversion-AB",
+  },
   {
     title: "FixMyStore",
     link: "/case-studies/FMS",
@@ -18,9 +22,6 @@ export const recents = [
     title: "Qissa",
     link: "/case-studies/Qissa",
   },
-  {
-    title: "CRO Redesigns",
-    link: "/case-studies/Conversion-AB",
-  },
+ 
 ];
 
