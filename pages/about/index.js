@@ -34,31 +34,27 @@ export default function About() {
           </div>
         </div>
 
-        {/* Bio */}
-        <div className="space-y-6 text-[#d9d0bf] text-lg leading-relaxed">
-          <p>
-            I’m <span className="text-[#f2d5b0]">Amna Riyas</span>, a designer
-            and creative developer passionate about crafting experiences that
-            balance aesthetics with usability. My work bridges{" "}
-            <span className="italic text-[#f8eedc]">visual storytelling</span>{" "}
-            and <span className="italic text-[#f8eedc]">user-centered design</span>,
-            with a focus on clarity, elegance, and meaningful interaction.
-          </p>
+ {/* Bio */}
+<div className="space-y-6 text-[#d9d0bf] text-lg leading-relaxed">
+  <p>
+    I like working in the space where things are slightly undefined, where
+    structure meets intuition, and ideas need gentle shaping rather than loud
+    decisions.
+  </p>
 
-          <p>
-            Over the years, I’ve worked on projects ranging from{" "}
-            <span className="text-[#f2d5b0]">branding & visual identity</span> to{" "}
-            <span className="text-[#f2d5b0]">motion design</span> and{" "}
-            <span className="text-[#f2d5b0]">web experiences</span>. My approach
-            blends minimalism with warmth, making digital interfaces not only
-            functional but memorable.
-          </p>
+  <p>
+    I’m drawn to clarity, but not the sterile kind. I care about details that
+    make interactions feel considered, interfaces that don’t ask users to think
+    too hard, and design that stays with you even after you’ve closed the tab.
+  </p>
 
-          <p>
-            When I’m not designing, I’m often exploring new creative mediums,
-            learning about technology, or simply finding inspiration in the
-            chaos of everyday life.
-          </p>
+  <p>
+    Outside of work, I’m usually experimenting with visuals, picking up new
+    tools just for the joy of learning them, or finding inspiration in everyday
+    chaos, the kind that reminds you why design needs empathy as much as logic.
+  </p>
+</div>
+
 
           {/* Button */}
           <div>
