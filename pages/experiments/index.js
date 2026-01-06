@@ -2,6 +2,50 @@ import React, { useState } from "react";
 import Link from "next/link";
 
 const experiments = [
+  // 🌿 Product / UX
+  {
+    title: "This Week",
+    tags: ["Product Design", "React", "UX", "Personal Tool"],
+    description:
+      "A calm space to decide what matters, one week at a time. Designed around continuity instead of pressure, with gentle weekly rollovers, archiving, and quiet progress.",
+    live: "https://thisweek-ten.vercel.app",
+  },
+
+  // 🎨 Design explorations
+  {
+    title: "Serendipity",
+    tags: ["Figma", "Design Experiment"],
+    description:
+      "A playful Figma Make exploration — experimenting with layout, form, and happy design accidents.",
+    live: "https://pascal-turtle-56364498.figma.site/",
+  },
+
+  // 🌐 Interactive / Visual
+  {
+    title: "Marine Radar",
+    tags: ["Three.js", "3D", "WebGL"],
+    description:
+      "A Three.js experiment visualizing a radar interface over a 3D globe — focused on interaction and performance.",
+    live: "https://marineradar.vercel.app/",
+  },
+  {
+    title: "Cosmic Journey",
+    tags: ["NASA API", "JavaScript", "UI"],
+    description:
+      "An interactive cosmic feed built using NASA’s open APIs — blending real data with visual storytelling.",
+    live: "https://cosmicjourney-pi.vercel.app/",
+  },
+
+  // 📊 Data / UI
+  {
+    title: "Project Status Dashboard",
+    tags: ["React", "Data Visualization"],
+    description:
+      "A dashboard experiment to visualize project status, tasks, and timelines — focused on clarity and hierarchy.",
+    live: "https://project-status-dashboard-tau.vercel.app/",
+  },
+
+  // 🤖 ML / Technical
   {
     title: "Face Recognition Attendance System",
     tags: ["Machine Learning", "OpenCV", "Python"],
@@ -11,45 +55,17 @@ const experiments = [
   },
   {
     title: "Movie Recommender Based on Mood",
-    tags: ["Python", "ML", "Content Filtering"],
+    tags: ["Python", "Machine Learning", "Recommender Systems"],
     description:
-      "Built a recommender that suggests movies based on a user’s mood — exploring how emotions shape discovery.",
+      "A recommender that suggests movies based on a user’s mood — exploring how emotions shape discovery.",
     github: "https://github.com/amnaarriyas/Movie-Recommender",
   },
   {
     title: "Sentiment Analyzer",
     tags: ["NLP", "React", "Python"],
     description:
-      "A lightweight tool that analyzes text sentiment — turning raw words into visualized insights.",
+      "A lightweight tool that analyzes text sentiment — turning raw words into interpretable insights.",
     github: "https://www.kaggle.com/code/amnariyas/sentiment-analyzer",
-  },
-  {
-    title: "Serendipity",
-    tags: ["Figma", "Design Experiment"],
-    description:
-      "A playful Figma Make exploration — experimenting with layout, form, and happy design accidents.",
-    live: "https://pascal-turtle-56364498.figma.site/",
-  },
-  {
-    title: "Marine Radar",
-    tags: ["Three.js", "3D"],
-    description:
-      "Tried out Three.js by building a radar view with a 3D globe — testing performance and interactivity on the web.",
-    live: "https://marineradar.vercel.app/",
-  },
-  {
-    title: "Cosmic Journey",
-    tags: ["NASA API", "JavaScript", "UI"],
-    description:
-      "Experimented with NASA’s open APIs to create an interactive cosmic feed — blending data and storytelling.",
-    live: "https://cosmicjourney-pi.vercel.app/",
-  },
-  {
-    title: "Project Status Dashboard",
-    tags: ["React", "Data Visualization"],
-    description:
-      "A dashboard experiment to visualize status, tasks, and timelines — practicing data clarity and UI polish.",
-    live: "https://project-status-dashboard-tau.vercel.app/",
   },
 ];
 
@@ -100,20 +116,26 @@ export default function ExperimentsPage() {
           filteredExperiments.map((exp, idx) => (
             <div
               key={idx}
-              className="group relative bg-[#111111] border border-[#F5E8DD]/10 rounded-2xl p-6 flex flex-col justify-between hover:border-[#F5E8DD]/30 hover:shadow-lg hover:shadow-[#f5e8dd]/10 transition"
+              className={`group relative rounded-2xl p-6 flex flex-col justify-between hover:border-[#F5E8DD]/30 hover:shadow-lg hover:shadow-[#f5e8dd]/10 transition ${
+                exp.title === "This Week"
+                  ? "bg-[#141414] border border-[#f2d5b0]/40"
+                  : "bg-[#111111] border border-[#F5E8DD]/10"
+              }`}
             >
               {/* Number Badge with Hover Animation */}
-              <div
-                className="
-                  absolute top-3 left-3 bg-[#000000aa] text-[#f2d5b0]
-                  px-3 py-1 rounded-full text-sm font-semibold
-                  opacity-80 transform -translate-y-1
-                  group-hover:opacity-100 group-hover:-translate-y-0
-                  transition-all duration-300
-                "
-              >
-                {String(idx + 1).padStart(2, "0")}
-              </div>
+              {exp.title !== "This Week" && (
+                <div
+                  className="
+                    absolute top-3 left-3 bg-[#000000aa] text-[#f2d5b0]
+                    px-3 py-1 rounded-full text-sm font-semibold
+                    opacity-80 transform -translate-y-1
+                    group-hover:opacity-100 group-hover:-translate-y-0
+                    transition-all duration-300
+                  "
+                >
+                  {String(idx + 1).padStart(2, "0")}
+                </div>
+              )}
 
               <div className="flex-1 mt-6">
                 {/* Headings */}
