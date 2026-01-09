@@ -1,9 +1,10 @@
 // pages/_app.js
-import '../styles/globals.css';
-import { Instrument_Serif } from 'next/font/google';
-import localFont from 'next/font/local';
-import { useEffect, useRef } from 'react';
-import { useRouter } from 'next/router';
+import "../styles/globals.css";
+import { Instrument_Serif } from "next/font/google";
+import localFont from "next/font/local";
+import { useEffect, useRef } from "react";
+import { useRouter } from "next/router";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 // Local Clash Display font
 const clashDisplay = localFont({
@@ -85,9 +86,12 @@ function MyApp({ Component, pageProps }) {
   }, [router]);
 
   return (
-    <main className={`${instrumentSerif.variable} ${clashDisplay.variable}`}>
-      <Component {...pageProps} />
-    </main>
+    <>
+      <main className={`${instrumentSerif.variable} ${clashDisplay.variable}`}>
+        <Component {...pageProps} />
+      </main>
+      <SpeedInsights />
+    </>
   );
 }
 
