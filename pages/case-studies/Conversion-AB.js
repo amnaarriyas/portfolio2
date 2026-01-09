@@ -206,7 +206,7 @@ export default function ConversionABCaseStudy() {
           <Link href="/case-studies" className="px-5 py-3 bg-[#f5e8dd] text-black rounded-md text-center font-medium">
             Explore More Case Studies
           </Link>
-          <a href="mailto:your@email.com" className="px-5 py-3 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD] text-center">
+          <a href="mailto:amnariyaskk@gmail.com" className="px-5 py-3 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD] text-center">
             Let’s Collaborate
           </a>
         </div>

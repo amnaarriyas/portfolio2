@@ -155,7 +155,7 @@ export default function KanchivaramCaseStudy() {
             Explore More Case Studies
           </Link>
           <a
-            href="mailto:your@email.com"
+            href="mailto:amnariyaskk@gmail.com"
             className="px-5 py-3 border border-[#F5E8DD]/20 rounded-md text-[#F5E8DD] text-center flex-1"
           >
             Let’s Collaborate
