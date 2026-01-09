@@ -5,6 +5,7 @@ import localFont from "next/font/local";
 import { useEffect, useRef } from "react";
 import { useRouter } from "next/router";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { Analytics } from "@vercel/analytics/next";
 
 // Local Clash Display font
 const clashDisplay = localFont({
@@ -91,6 +92,7 @@ function MyApp({ Component, pageProps }) {
         <Component {...pageProps} />
       </main>
       <SpeedInsights />
+      <Analytics />
     </>
   );
 }
