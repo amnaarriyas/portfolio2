@@ -13,7 +13,7 @@ export default function QissaCaseStudy() {
       {/* Hero */}
       <header className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center mb-12">
         <div className="md:col-span-2">
-          <h1 className="font-clash text-4xl md:text-5xl leading-tight">Qissa – Motion & Brand Applications</h1>
+          <h1 className="font-clash text-4xl md:text-5xl leading-tight">Qissa – Brand Applications</h1>
           <p className="mt-4 text-[#d9d0bf] max-w-2xl">
             Bringing Qissa’s wedding planning identity to life across print and branded touchpoints.
           </p>
