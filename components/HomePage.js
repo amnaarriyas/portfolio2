@@ -89,8 +89,7 @@ export default function HomePage() {
             </p>
 
             <p className="font-clash text-base sm:text-lg leading-relaxed text-[#F5E8DD]/60 max-w-[26rem]">
-              I blend UX, UI, and development to reduce confusion and improve
-              product interactions.
+            Blending UX, UI, and development to reduce friction and improve interactions.
             </p>
 
             <p className="font-clash text-xs sm:text-sm tracking-wide text-[#F5E8DD]/55">
