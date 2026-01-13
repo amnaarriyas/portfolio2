@@ -84,8 +84,8 @@ export default function HomePage() {
         <div className="flex justify-start px-4 md:px-0 max-w-xl mx-auto text-left pt-16 sm:pt-12 md:pt-0">
           <div className="space-y-5">
             <p className="font-clash text-2xl sm:text-3xl md:text-4xl leading-tight">
-              I design clear, intuitive digital
-              <span className="block">experiences that actually work.</span>
+            Complexity turned into clear,
+              <span className="block">usable digital experiences.</span>
             </p>
 
             <p className="font-clash text-base sm:text-lg leading-relaxed text-[#F5E8DD]/60 max-w-[26rem]">
