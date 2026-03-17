@@ -1,0 +1,38 @@
+.list {
+  position: relative;
+  width: 100%;
+}
+
+.itemWrapper {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  will-change: transform, width, height;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+.colorOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(45deg, rgba(255, 243, 221, 0.5), rgba(200, 200, 200, 0.3));
+  opacity: 0;
+  pointer-events: none;
+  border-radius: 12px;
+}
+
+.loader {
+  border: 6px solid #f3f3f3; /* light gray */
+  border-top: 6px solid #f8eedc; /* beige accent */
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
