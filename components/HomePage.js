@@ -89,7 +89,7 @@ export default function HomePage() {
             </p>
 
             <p className="font-clash text-base sm:text-lg leading-relaxed text-[#F5E8DD]/60 max-w-[26rem]">
-            I design interfaces, campaign visuals, and interactive web experiences using Figma, Framer, and Rive.
+            I design interfaces, campaign visuals, and interactive web experiences using Figma, Framer, and Rive. 
             </p>
 
             
